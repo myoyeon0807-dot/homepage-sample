@@ -14,8 +14,8 @@
   --white:#fff;
   --text:#24262b;
   --muted:#6e6c67;
-  --line:rgba(22,24,29,.12);
-  --line-2:rgba(22,24,29,.22);
+  --line:rgba(var(--ink-rgb),.12);
+  --line-2:rgba(var(--ink-rgb),.22);
   --gold:#9c7c4e;     /* 밝은 바탕용 골드 (글자 대비 확보) */
   --gold-l:#c8aa7a;   /* 어두운 바탕용 골드 */
   --kakao:#fee500;
@@ -116,7 +116,7 @@ section{padding:96px 0}
 .kicker{display:flex;align-items:center;gap:14px;font-size:13px;letter-spacing:.08em;color:var(--gold);font-weight:500;margin-bottom:28px}
 .kicker .rule{width:36px;height:1px;background:var(--gold)}
 .hero h1{font-family:var(--serif);font-weight:300;font-size:38px;line-height:1.32;color:var(--ink);letter-spacing:-.035em}
-.hero h1 em{font-style:normal;font-weight:500;background:linear-gradient(transparent 70%,rgba(200,170,122,.35) 70%)}
+.hero h1 em{font-style:normal;font-weight:500;background:linear-gradient(transparent 70%,rgba(var(--acc-rgb),.35) 70%)}
 .hero-name{font-family:var(--serif);font-size:19px;margin-top:22px;color:var(--ink)}
 .hero-name b{font-weight:600}
 .brand-line{font-family:var(--serif);font-size:14.5px;color:var(--gold);margin-top:22px;padding-left:14px;border-left:1px solid var(--gold)}
@@ -125,7 +125,7 @@ section{padding:96px 0}
 .hero-note{font-size:12.5px;color:var(--muted);margin-top:16px}
 .hero-photo{position:relative;margin:0 -22px}
 .hero-photo img{width:100%;height:auto;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%);mask-image:linear-gradient(180deg,transparent 0,#000 14%)}
-.hero-sign{position:absolute;left:22px;bottom:26px;background:rgba(22,24,29,.88);color:#fff;padding:14px 20px;display:flex;flex-direction:column}
+.hero-sign{position:absolute;left:22px;bottom:26px;background:rgba(var(--ink-rgb),.88);color:#fff;padding:14px 20px;display:flex;flex-direction:column}
 .hero-sign .en{font-family:var(--latin);font-style:italic;font-size:22px;color:var(--gold-l);line-height:1.1}
 .hero-sign .ko{font-size:12px;color:rgba(255,255,255,.72);margin-top:5px;letter-spacing:.04em}
 @media (min-width:900px){
@@ -218,16 +218,16 @@ section{padding:96px 0}
 
 /* ---------- 경청과 집요함 ---------- */
 .brand{background:var(--ink);color:#fff;position:relative;overflow:hidden}
-.brand::after{content:"";position:absolute;right:-120px;top:-120px;width:480px;height:480px;border:1px solid rgba(200,170,122,.14);border-radius:50%}
+.brand::after{content:"";position:absolute;right:-120px;top:-120px;width:480px;height:480px;border:1px solid rgba(var(--acc-rgb),.14);border-radius:50%}
 .brand-grid{display:grid;gap:56px;position:relative;z-index:1}
 .brand-photo{position:relative;max-width:460px}
-.brand-photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid rgba(200,170,122,.5)}
+.brand-photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid rgba(var(--acc-rgb),.5)}
 .brand-photo img{position:relative;width:100%;filter:grayscale(.15)}
 .brand-title{font-family:var(--serif);font-weight:300;font-size:46px;line-height:1.15;letter-spacing:-.04em;color:#fff}
 .brand-title .amp{font-family:var(--latin);font-style:italic;color:var(--gold-l);font-weight:400;margin:0 .12em}
 .brand-item{margin-top:40px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
 .kw{font-family:var(--serif);font-size:15px;color:var(--gold-l);letter-spacing:.04em}
-.kw i{font-family:var(--latin);font-size:17px;margin-left:8px;color:rgba(200,170,122,.7)}
+.kw i{font-family:var(--latin);font-size:17px;margin-left:8px;color:rgba(var(--acc-rgb),.7)}
 .brand-item h3{font-family:var(--serif);font-weight:400;font-size:24px;margin:8px 0 10px}
 .brand-item p{color:rgba(255,255,255,.66);font-size:15px}
 .quote{margin-top:48px;font-family:var(--serif);font-weight:300;font-size:21px;line-height:1.6;color:#fff;padding-left:22px;border-left:1px solid var(--gold-l)}
@@ -385,7 +385,7 @@ section{padding:96px 0}
 }
 
 /* ---------- 바닥 ---------- */
-footer{background:#0f1115;color:rgba(255,255,255,.55);padding:64px 0 40px;font-size:13px}
+footer{background:var(--ink-deep);color:rgba(255,255,255,.55);padding:64px 0 40px;font-size:13px}
 .foot-grid{display:grid;gap:28px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.08)}
 .f-name{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:20px;color:#fff}
 .f-name .logo-mark{border-color:var(--gold-l);color:var(--gold-l)}
@@ -412,7 +412,7 @@ footer{background:#0f1115;color:rgba(255,255,255,.55);padding:64px 0 40px;font-s
 /* ---- 위쪽 메뉴: 내리면 얇아지고 그림자 ---- */
 .top{transition:box-shadow var(--t) var(--ease),background var(--t) var(--ease)}
 .top .wrap{transition:height var(--t) var(--ease)}
-.top.scrolled{box-shadow:0 8px 30px rgba(22,24,29,.08);background:rgba(246,243,237,.97)}
+.top.scrolled{box-shadow:0 8px 30px rgba(var(--ink-rgb),.08);background:rgba(246,243,237,.97)}
 .logo-mark{transition:background var(--t) var(--ease),color var(--t) var(--ease)}
 .logo:hover .logo-mark{background:var(--gold);color:#fff}
 
@@ -429,7 +429,7 @@ footer{background:#0f1115;color:rgba(255,255,255,.55);padding:64px 0 40px;font-s
   .has-sub:hover>a::before,.has-sub:focus-within>a::before{transform:rotate(225deg);margin-top:-1px}
 
   /* 펼침 상자: 흰 바탕 + 또렷한 글자 + 금색 윗선 + 부드러운 그림자 */
-  .sub{position:absolute;left:-24px;top:100%;min-width:248px;background:#fff;border-top:2px solid var(--gold);box-shadow:0 22px 50px rgba(22,24,29,.14);padding:10px 0;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s var(--ease),transform .25s var(--ease),visibility .25s;z-index:5}
+  .sub{position:absolute;left:-24px;top:100%;min-width:248px;background:#fff;border-top:2px solid var(--gold);box-shadow:0 22px 50px rgba(var(--ink-rgb),.14);padding:10px 0;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s var(--ease),transform .25s var(--ease),visibility .25s;z-index:5}
   .has-sub:hover .sub,.has-sub:focus-within .sub{opacity:1;visibility:visible;transform:translateY(0)}
   .sub a{position:relative;display:block;padding:11px 26px;font-size:14.5px;color:var(--text);transition:padding var(--t) var(--ease),background var(--t) var(--ease),color var(--t) var(--ease)}
   .sub a::before{content:"";position:absolute;left:14px;top:50%;width:0;height:1px;background:var(--gold);transition:width var(--t) var(--ease)}
@@ -449,7 +449,7 @@ footer{background:#0f1115;color:rgba(255,255,255,.55);padding:64px 0 40px;font-s
 .btn{transition:background var(--t) var(--ease),color var(--t) var(--ease),border-color var(--t) var(--ease),transform var(--t) var(--ease),box-shadow var(--t) var(--ease)}
 .btn:active{transform:scale(.985)}
 @media (hover:hover){
-  .btn-ink:hover{background:var(--ink-3);transform:translateY(-2px);box-shadow:0 12px 26px rgba(22,24,29,.22)}
+  .btn-ink:hover{background:var(--ink-3);transform:translateY(-2px);box-shadow:0 12px 26px rgba(var(--ink-rgb),.22)}
   .btn-kakao:hover{background:#f5dc00;transform:translateY(-2px);box-shadow:0 12px 26px rgba(120,105,0,.22)}
   .btn-ghost:hover{transform:translateY(-2px)}
   .btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.25)}
@@ -459,7 +459,7 @@ footer{background:#0f1115;color:rgba(255,255,255,.55);padding:64px 0 40px;font-s
 
 /* ---- 자가진단 띠 ---- */
 .self-check{transition:background var(--t) var(--ease),transform var(--t) var(--ease),box-shadow var(--t) var(--ease)}
-@media (hover:hover){.self-check:hover{background:var(--ink-3);transform:translateY(-2px);box-shadow:0 16px 34px rgba(22,24,29,.2)}}
+@media (hover:hover){.self-check:hover{background:var(--ink-3);transform:translateY(-2px);box-shadow:0 16px 34px rgba(var(--ink-rgb),.2)}}
 
 /* ---- 업무분야 카드: 금색 윗선이 그어지고 화살표가 이동 ---- */
 .area{transition:background var(--t) var(--ease)}
@@ -492,14 +492,14 @@ footer{background:#0f1115;color:rgba(255,255,255,.55);padding:64px 0 40px;font-s
 .case h3{background:linear-gradient(var(--gold),var(--gold)) left bottom/0 1px no-repeat;transition:background-size .4s var(--ease);display:inline;padding-bottom:2px}
 .case h3+.point{display:block}
 @media (min-width:900px){
-  .case:hover{background:#fff;transform:translateY(-6px);box-shadow:0 26px 54px rgba(22,24,29,.12);border-top-color:var(--gold)}
+  .case:hover{background:#fff;transform:translateY(-6px);box-shadow:0 26px 54px rgba(var(--ink-rgb),.12);border-top-color:var(--gold)}
   .case:hover h3{color:var(--ink);background-size:100% 1px}
-  .case:hover .result{color:#7f6133}
+  .case:hover .result{color:var(--gold-d)}
 }
 
 /* ---- 후기 ---- */
 .review{transition:transform var(--t) var(--ease),box-shadow var(--t) var(--ease),border-color var(--t) var(--ease)}
-@media (hover:hover){.review:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(22,24,29,.08);border-color:var(--gold-l)}}
+@media (hover:hover){.review:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(var(--ink-rgb),.08);border-color:var(--gold-l)}}
 
 /* ---- 사진: 테두리 안에서 아주 조금 확대 ---- */
 .profile-photo,.brand-photo{overflow:hidden}
@@ -555,7 +555,7 @@ footer a:hover{color:#fff}
 @media (min-width:900px){
   .dock{position:fixed;right:0;top:50%;z-index:55;display:flex;flex-direction:column;align-items:flex-end;gap:1px;transform:translate(110%,-50%);opacity:0;transition:transform .5s var(--ease),opacity .5s var(--ease)}
   .dock.show,html:not(.js) .dock{transform:translate(0,-50%);opacity:1}
-  .dock a{display:flex;align-items:stretch;height:60px;background:var(--ink);color:#fff;box-shadow:0 10px 30px rgba(22,24,29,.18);transition:background var(--t) var(--ease)}
+  .dock a{display:flex;align-items:stretch;height:60px;background:var(--ink);color:#fff;box-shadow:0 10px 30px rgba(var(--ink-rgb),.18);transition:background var(--t) var(--ease)}
   .dock .d-ico{flex:none;width:60px;display:grid;place-items:center}
   .dock .d-ico .ico{width:22px;height:22px}
   .dock .d-label{display:flex;flex-direction:column;justify-content:center;max-width:0;overflow:hidden;white-space:nowrap;opacity:0;transition:max-width .35s var(--ease),opacity .25s var(--ease),padding .35s var(--ease)}
@@ -599,7 +599,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
    호버 색: 깊은 먹색 바탕 + 샴페인 골드(금속 느낌 그라데이션) + 은은한 빛 스침
    ========================================================= */
 :root{
-  --gold-grad:linear-gradient(120deg,#a8834c 0%,#e9d3a6 45%,#c9a66b 70%,#a8834c 100%);
+  --gold-grad:linear-gradient(120deg,#a8834c 0%,var(--acc-l) 45%,var(--acc-m) 70%,#a8834c 100%);
   --ink-grad:linear-gradient(145deg,#15171c 0%,#232730 60%,#1b1e25 100%);
   --champ:#fbf6ea;
   --gold-d:#86683a;
@@ -629,7 +629,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 @media (min-width:1080px){
   .nav-item>a::after{height:2px;background:var(--gold-grad);bottom:-2px;transition:transform .5s var(--ease2)}
   .nav-item:hover>a,.nav-item:focus-within>a{color:var(--gold-d)}
-  .sub{border-top:0;box-shadow:0 30px 70px rgba(22,24,29,.18),0 2px 0 rgba(22,24,29,.03);padding:14px 0 12px;transition:opacity .35s var(--ease2),transform .35s var(--ease2),visibility .35s}
+  .sub{border-top:0;box-shadow:0 30px 70px rgba(var(--ink-rgb),.18),0 2px 0 rgba(var(--ink-rgb),.03);padding:14px 0 12px;transition:opacity .35s var(--ease2),transform .35s var(--ease2),visibility .35s}
   .sub::before{content:"";position:absolute;left:0;top:0;width:100%;height:2px;background:var(--gold-grad);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease2) .05s}
   .has-sub:hover .sub::before,.has-sub:focus-within .sub::before{transform:scaleX(1)}
   .sub a{transition:padding .35s var(--ease2),background .35s var(--ease2),color .35s var(--ease2)}
@@ -638,19 +638,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   .sub a:hover::before,.sub a:focus-visible::before{width:16px}
   .top-cta::before{background:var(--gold-grad)}
   .top-cta{transition:color .35s var(--ease2),box-shadow .35s var(--ease2),transform .35s var(--ease2)}
-  .top-cta:hover{box-shadow:0 10px 24px rgba(168,131,76,.32);transform:translateY(-1px)}
+  .top-cta:hover{box-shadow:0 10px 24px rgba(var(--acc2-rgb),.32);transform:translateY(-1px)}
   .top-call:hover{color:var(--gold-d)}
 }
 .logo:hover .logo-mark{background:var(--gold-grad);color:#fff;border-color:transparent}
 
 /* ---- 먹색·테두리 버튼 ---- */
 @media (hover:hover){
-  .btn-ink:hover{background:var(--ink-grad);color:#f0dcb4;transform:translateY(-3px);box-shadow:0 18px 38px rgba(22,24,29,.3),inset 0 0 0 1px rgba(200,170,122,.55)}
-  .btn-ghost:hover{background:var(--ink-grad);color:#f0dcb4;border-color:transparent;transform:translateY(-3px);box-shadow:0 18px 38px rgba(22,24,29,.26),inset 0 0 0 1px rgba(200,170,122,.55)}
+  .btn-ink:hover{background:var(--ink-grad);color:var(--acc-l2);transform:translateY(-3px);box-shadow:0 18px 38px rgba(var(--ink-rgb),.3),inset 0 0 0 1px rgba(var(--acc-rgb),.55)}
+  .btn-ghost:hover{background:var(--ink-grad);color:var(--acc-l2);border-color:transparent;transform:translateY(-3px);box-shadow:0 18px 38px rgba(var(--ink-rgb),.26),inset 0 0 0 1px rgba(var(--acc-rgb),.55)}
   .btn-gold{background:var(--gold-grad);background-size:160% 100%;transition:background-position .6s var(--ease2),transform .35s var(--ease2),box-shadow .35s var(--ease2)}
   .btn-gold:hover{background:var(--gold-grad);background-size:160% 100%;background-position:100% 0;transform:translateY(-3px);box-shadow:0 18px 38px rgba(0,0,0,.35)}
-  .self-check:hover{background:var(--ink-grad);box-shadow:0 22px 46px rgba(22,24,29,.28),inset 0 0 0 1px rgba(200,170,122,.5)}
-  .self-check:hover b{color:#f0dcb4}
+  .self-check:hover{background:var(--ink-grad);box-shadow:0 22px 46px rgba(var(--ink-rgb),.28),inset 0 0 0 1px rgba(var(--acc-rgb),.5)}
+  .self-check:hover b{color:var(--acc-l2)}
 }
 
 /* ---- 업무분야: 3×3 박스 ---- */
@@ -679,17 +679,17 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   .a-tag{top:40px;right:36px}
   .abox h3{font-size:23px;margin-top:22px}
   .abox p{display:block}
-  .ab-go{display:grid;place-items:center;position:absolute;right:32px;bottom:30px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(156,124,78,.55);color:var(--gold);transition:background .5s var(--ease2),color .4s var(--ease2),transform .5s var(--ease2),border-color .4s var(--ease2)}
+  .ab-go{display:grid;place-items:center;position:absolute;right:32px;bottom:30px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(var(--acc2-rgb),.55);color:var(--gold);transition:background .5s var(--ease2),color .4s var(--ease2),transform .5s var(--ease2),border-color .4s var(--ease2)}
   .ab-go svg{width:18px;height:18px}
   .abox::before{content:"";position:absolute;left:0;top:0;width:100%;height:2px;background:var(--gold-grad);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease2)}
 }
 @media (hover:hover) and (min-width:900px){
-  .abox:hover{background:var(--ink-grad);border-color:rgba(200,170,122,.55);transform:translateY(-8px);box-shadow:0 34px 70px rgba(22,24,29,.3)}
+  .abox:hover{background:var(--ink-grad);border-color:rgba(var(--acc-rgb),.55);transform:translateY(-8px);box-shadow:0 34px 70px rgba(var(--ink-rgb),.3)}
   .abox:hover::before{transform:scaleX(1)}
   .abox:hover h3{color:#fff}
   .abox:hover p{color:rgba(255,255,255,.7)}
-  .abox:hover .ab-no{color:#e9d3a6}
-  .abox:hover .a-tag{color:#e9d3a6;border-color:rgba(233,211,166,.7)}
+  .abox:hover .ab-no{color:var(--acc-l)}
+  .abox:hover .a-tag{color:var(--acc-l);border-color:rgba(var(--acc-rgb),.7)}
   .abox:hover .ab-go{background:var(--gold-grad);color:var(--ink);border-color:transparent;transform:translateX(6px)}
 }
 
@@ -697,18 +697,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .case{transition:transform .5s var(--ease2),box-shadow .5s var(--ease2),background .5s var(--ease2),border-color .5s var(--ease2)}
 .case .type,.case .point,.case h3,.case .result{transition:color .4s var(--ease2),border-color .4s var(--ease2),text-decoration-color .4s var(--ease2)}
 @media (hover:hover) and (min-width:900px){
-  .case:hover{background:var(--ink-grad);transform:translateY(-8px);box-shadow:0 34px 70px rgba(22,24,29,.3);border-top-color:#c9a66b}
-  .case:hover .result{color:#e9d3a6}
-  .case:hover h3{color:#fff;text-decoration-color:rgba(233,211,166,.6)}
+  .case:hover{background:var(--ink-grad);transform:translateY(-8px);box-shadow:0 34px 70px rgba(var(--ink-rgb),.3);border-top-color:var(--acc-m)}
+  .case:hover .result{color:var(--acc-l)}
+  .case:hover h3{color:#fff;text-decoration-color:rgba(var(--acc-rgb),.6)}
   .case:hover .type{color:rgba(255,255,255,.55)}
   .case:hover .point{color:rgba(255,255,255,.7);border-top-color:rgba(255,255,255,.14)}
-  .case:hover .point span{color:#e9d3a6}
+  .case:hover .point span{color:var(--acc-l)}
 }
 
 /* ---- 그 밖의 줄·카드 ---- */
 @media (hover:hover){
-  .ins-card:not(.warn):hover{background:#fff;box-shadow:inset 0 2px 0 #c9a66b}
-  .review:hover{border-color:#d9c298;box-shadow:0 26px 54px rgba(134,104,58,.14)}
+  .ins-card:not(.warn):hover{background:#fff;box-shadow:inset 0 2px 0 var(--acc-m)}
+  .review:hover{border-color:var(--acc-m2);box-shadow:0 26px 54px rgba(var(--acc2-rgb),.14)}
   .video-item:hover{color:var(--gold-d);padding-left:12px}
   .video-item:hover .play{background:var(--gold-grad);border-color:transparent}
   .qa-list li:hover{background:var(--champ);padding-left:12px}
@@ -722,9 +722,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 @media (min-width:900px){
   .dock a{transition:background .4s var(--ease2),color .4s var(--ease2)}
   .dock .d-label{transition:max-width .5s var(--ease2),opacity .35s var(--ease2),padding .5s var(--ease2)}
-  .dock .d-call:hover,.dock .d-apply:hover{background:var(--ink-grad);box-shadow:0 14px 34px rgba(22,24,29,.3),inset 0 0 0 1px rgba(200,170,122,.55)}
-  .dock .d-call:hover .d-label b,.dock .d-apply:hover .d-label b{color:#f0dcb4}
-  .dock .d-call:hover .d-ico,.dock .d-apply:hover .d-ico{color:#e9d3a6}
+  .dock .d-call:hover,.dock .d-apply:hover{background:var(--ink-grad);box-shadow:0 14px 34px rgba(var(--ink-rgb),.3),inset 0 0 0 1px rgba(var(--acc-rgb),.55)}
+  .dock .d-call:hover .d-label b,.dock .d-apply:hover .d-label b{color:var(--acc-l2)}
+  .dock .d-call:hover .d-ico,.dock .d-apply:hover .d-ico{color:var(--acc-l)}
   .dock .d-top:hover{background:var(--champ);color:var(--gold-d)}
 }
 
@@ -739,7 +739,7 @@ img{height:auto}
    ========================================================= */
 .sub-main section{padding:72px 0}
 .page-head{background:linear-gradient(180deg,#ecebe8 0%,var(--paper) 100%);padding:56px 0 52px!important;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
-.page-head::after{content:"";position:absolute;right:-140px;top:-160px;width:460px;height:460px;border:1px solid rgba(156,124,78,.22);border-radius:50%}
+.page-head::after{content:"";position:absolute;right:-140px;top:-160px;width:460px;height:460px;border:1px solid rgba(var(--acc2-rgb),.22);border-radius:50%}
 .crumb{font-size:12.5px;color:var(--muted);margin-bottom:26px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .crumb a{transition:color .3s}
 .crumb a:hover{color:var(--gold-d)}
@@ -776,7 +776,7 @@ img{height:auto}
 .how li::before{content:"0" counter(h);position:absolute;left:22px;top:20px;font-family:var(--latin);font-style:italic;font-size:26px;color:var(--gold)}
 .how b{font-family:var(--serif);font-weight:500;font-size:17.5px;color:var(--ink)}
 .how p{margin-top:6px;color:var(--muted);font-size:14.5px}
-@media (hover:hover){.how li:hover{border-color:#d9c298;background:#fff;transform:translateX(6px)}}
+@media (hover:hover){.how li:hover{border-color:var(--acc-m2);background:#fff;transform:translateX(6px)}}
 .sample-note{margin-top:34px;font-size:12.5px;color:#8a2a2a}
 .law{margin-top:28px;font-size:13px;color:var(--muted);padding:14px 18px;background:var(--paper)}
 .back{margin-top:30px}
@@ -807,7 +807,7 @@ img{height:auto}
 .side-link{display:block;padding:22px 24px;background:var(--ink);color:#fff;position:relative;overflow:hidden;transition:background .4s var(--ease2),box-shadow .4s var(--ease2),transform .4s var(--ease2)}
 .side-link b{display:block;font-family:var(--serif);font-weight:500;font-size:16px}
 .side-link span{display:block;font-size:13px;color:var(--gold-l);margin-top:6px}
-@media (hover:hover){.side-link:hover{background:var(--ink-grad);transform:translateY(-3px);box-shadow:0 20px 40px rgba(22,24,29,.25),inset 0 0 0 1px rgba(200,170,122,.5)}}
+@media (hover:hover){.side-link:hover{background:var(--ink-grad);transform:translateY(-3px);box-shadow:0 20px 40px rgba(var(--ink-rgb),.25),inset 0 0 0 1px rgba(var(--acc-rgb),.5)}}
 
 /* 관련 사례 · 사례 목록 */
 .rel{background:var(--paper)}
@@ -815,14 +815,14 @@ img{height:auto}
 .case-link{display:block}
 .case .ext{display:block;margin-top:18px;font-size:12px;color:var(--muted);letter-spacing:.02em}
 .case .ext.in{color:var(--gold-d)}
-@media (hover:hover) and (min-width:900px){.case:hover .ext{color:rgba(255,255,255,.55)}.case:hover .ext.in{color:#e9d3a6}}
+@media (hover:hover) and (min-width:900px){.case:hover .ext{color:rgba(255,255,255,.55)}.case:hover .ext.in{color:var(--acc-l)}}
 .case[hidden]{display:none}
 .filters{display:grid;gap:14px;margin-bottom:36px;padding-bottom:28px;border-bottom:1px solid var(--line)}
 .f-group{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .f-label{font-family:var(--serif);font-size:13.5px;color:var(--ink);width:72px}
 .chip{font:inherit;font-size:13.5px;color:var(--muted);background:#fff;border:1px solid var(--line-2);padding:8px 16px;cursor:pointer;transition:color .35s var(--ease2),background .35s var(--ease2),border-color .35s var(--ease2)}
 .chip:hover{color:var(--gold-d);border-color:var(--gold);background:var(--champ)}
-.chip.on{background:var(--ink);color:#f0dcb4;border-color:var(--ink)}
+.chip.on{background:var(--ink);color:var(--acc-l2);border-color:var(--ink)}
 .chip:active{transform:scale(.97)}
 .empty{text-align:center;color:var(--muted);padding:40px 0}
 
@@ -835,7 +835,7 @@ img{height:auto}
 .cta-copy p{color:rgba(255,255,255,.6);font-size:14px;margin-top:10px}
 .cta-btns{display:grid;gap:10px}
 .btn-line{border-color:rgba(255,255,255,.35);color:#fff;background:transparent}
-@media (hover:hover){.btn-line:hover{border-color:#e9d3a6;color:#f0dcb4;transform:translateY(-3px)}}
+@media (hover:hover){.btn-line:hover{border-color:var(--acc-l);color:var(--acc-l2);transform:translateY(-3px)}}
 .cta-note{font-size:12px;color:rgba(255,255,255,.42)}
 
 @media (min-width:900px){
@@ -899,8 +899,8 @@ img{height:auto}
 .result-strip a{display:grid;grid-template-columns:1fr auto;grid-template-areas:"t r" "f r";align-items:center;gap:2px 16px;padding:16px 0;transition:background .3s var(--ease2)}
 .rs-type{grid-area:t;font-size:13.5px;color:rgba(255,255,255,.6)}
 .rs-from{grid-area:f;font-size:14.5px;color:rgba(255,255,255,.86)}
-.result-strip b{grid-area:r;font-family:var(--serif);font-weight:500;font-size:22px;color:#e9d3a6;white-space:nowrap}
-.rs-more a{display:block;font-size:14px;color:#e9d3a6;text-align:right}
+.result-strip b{grid-area:r;font-family:var(--serif);font-weight:500;font-size:22px;color:var(--acc-l);white-space:nowrap}
+.rs-more a{display:block;font-size:14px;color:var(--acc-l);text-align:right}
 .rs-more br{display:none}
 .rs-note{color:rgba(255,255,255,.42);padding:10px 0 14px}
 @media (min-width:900px){
@@ -957,19 +957,19 @@ img{height:auto}
 .map-link{margin-top:22px;display:grid;gap:4px;padding:20px 22px;border:1px solid rgba(255,255,255,.16);transition:border-color .3s var(--ease2),background .3s var(--ease2)}
 .map-link b{font-family:var(--serif);font-weight:500;font-size:16.5px;color:#fff}
 .map-link span{font-size:14px;color:rgba(255,255,255,.6)}
-.map-link em{font-style:normal;font-size:14px;color:#e9d3a6;margin-top:6px}
-.map-link:hover{border-color:#c9a66b;background:rgba(255,255,255,.04)}
+.map-link em{font-style:normal;font-size:14px;color:var(--acc-l);margin-top:6px}
+.map-link:hover{border-color:var(--acc-m);background:rgba(255,255,255,.04)}
 .sample-tag{font-family:var(--sans);font-size:12px;color:#e9a0a0;margin-left:8px}
 @media (min-width:900px){.contact-grid.one{grid-template-columns:minmax(0,760px);justify-content:center}}
 
 /* ---- PC 오른쪽 상담 배너: 처음부터, 글자와 함께 ---- */
 @media (min-width:900px){
   .dock,.dock.show{transform:translate(0,-50%);opacity:1;gap:2px}
-  .dock a{height:auto;min-height:58px;flex-direction:column-reverse;align-items:center;justify-content:center;width:64px;padding:10px 0 9px;box-shadow:0 10px 30px rgba(22,24,29,.16)}
+  .dock a{height:auto;min-height:58px;flex-direction:column-reverse;align-items:center;justify-content:center;width:64px;padding:10px 0 9px;box-shadow:0 10px 30px rgba(var(--ink-rgb),.16)}
   .dock .d-ico{width:auto;height:22px}
   .dock .d-label,.dock a:hover .d-label,.dock a:focus-visible .d-label{max-width:none;opacity:1;padding:0;overflow:visible;white-space:normal;text-align:center;margin-top:5px}
   .dock .d-label b{font-size:11.5px;font-weight:600;line-height:1.25;letter-spacing:-.02em}
-  .dock .d-label small{position:absolute;right:100%;top:0;height:100%;display:flex;align-items:center;white-space:nowrap;background:var(--ink);color:#f0dcb4;padding:0 16px;font-size:13px;opacity:0;visibility:hidden;transform:translateX(8px);transition:opacity .3s var(--ease2),transform .3s var(--ease2),visibility .3s}
+  .dock .d-label small{position:absolute;right:100%;top:0;height:100%;display:flex;align-items:center;white-space:nowrap;background:var(--ink);color:var(--acc-l2);padding:0 16px;font-size:13px;opacity:0;visibility:hidden;transform:translateX(8px);transition:opacity .3s var(--ease2),transform .3s var(--ease2),visibility .3s}
   .dock a{position:relative;overflow:visible}
   .dock a:hover .d-label small,.dock a:focus-visible .d-label small{opacity:1;visibility:visible;transform:none}
   .dock .d-kakao .d-label small{background:#191919;color:var(--kakao)}
@@ -1004,8 +1004,8 @@ a[href^="tel"].btn:hover .tel-ico,.dock .d-call:hover .tel-ico{animation:none}
   .how li:hover{transform:none;background:var(--paper);border-color:var(--line)}
 }
 @media (hover:hover) and (min-width:900px){
-  .abox:hover{transform:translateY(-5px);box-shadow:0 24px 50px rgba(22,24,29,.24)}
-  .case:hover{transform:translateY(-5px);box-shadow:0 24px 50px rgba(22,24,29,.24)}
+  .abox:hover{transform:translateY(-5px);box-shadow:0 24px 50px rgba(var(--ink-rgb),.24)}
+  .case:hover{transform:translateY(-5px);box-shadow:0 24px 50px rgba(var(--ink-rgb),.24)}
 }
 @media (hover:hover){.btn-kakao:hover,.btn-ink:hover,.btn-ghost:hover,.btn-gold:hover,.btn-line:hover{transform:translateY(-2px)}}
 
@@ -1025,3 +1025,62 @@ a[href^="tel"].btn:hover .tel-ico,.dock .d-call:hover .tel-ico{animation:none}
   .profile-photo img{width:100%;max-width:none;height:100%;object-fit:cover;object-position:50% 0}
   .profile-copy{align-self:center}
 }
+
+
+/* =========================================================
+   분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)
+   A 지금(아이보리·먹색·샴페인 골드) / B 네이비·실버블루 / C 딥그린·브라스 / D 와인·로즈골드
+   build.py가 디자인 파일의 금색·먹색 글자값을 아래 변수로 바꿔 넣습니다.
+   ========================================================= */
+:root{
+  --acc-l:#e9d3a6; --acc-l2:#f0dcb4; --acc-m:#c9a66b; --acc-m2:#d9c298;
+  --acc-rgb:200,170,122; --acc2-rgb:156,124,78; --ink-rgb:22,24,29;
+  --ink-deep:#0f1115; --top-rgb:246,243,237; --photo-bg:#f9f9f9;
+}
+
+/* ---- B. 네이비 · 실버블루 : 또렷하고 단정한 느낌 ---- */
+html[data-theme="b"]{
+  --ink:#0e1c36; --ink-2:#14264a; --ink-3:#1d3463; --ink-deep:#081226; --ink-rgb:14,28,54;
+  --paper:#f4f6fa; --paper-2:#e8edf5; --champ:#eef3fb; --top-rgb:255,255,255;
+  --gold:#2f5597; --gold-l:#9db7e6; --gold-d:#234378;
+  --acc-l:#c9daf6; --acc-l2:#dbe6fa; --acc-m:#7fa0dc; --acc-m2:#b3c8ee;
+  --acc-rgb:127,160,220; --acc2-rgb:47,85,151;
+  --gold-grad:linear-gradient(120deg,#2f5597 0%,#b9cdf2 45%,#7fa0dc 70%,#2f5597 100%);
+  --ink-grad:linear-gradient(145deg,#0b1730 0%,#1a3160 60%,#10214a 100%);
+  --line:rgba(14,28,54,.12); --line-2:rgba(14,28,54,.22);
+}
+
+/* ---- C. 딥그린 · 브라스 : 차분하고 깊은 느낌 ---- */
+html[data-theme="c"]{
+  --ink:#14302a; --ink-2:#1a3d35; --ink-3:#235046; --ink-deep:#0c211c; --ink-rgb:20,48,42;
+  --paper:#f5f2e8; --paper-2:#ebe6d6; --champ:#f8f3e2; --top-rgb:245,242,232;
+  --gold:#86683a; --gold-l:#c8aa7a; --gold-d:#6f552d;
+  --acc-l:#e6d2a8; --acc-l2:#efdfbb; --acc-m:#c4a268; --acc-m2:#d6bf92;
+  --acc-rgb:196,162,104; --acc2-rgb:134,104,58;
+  --gold-grad:linear-gradient(120deg,#9a7a44 0%,#ead7ad 45%,#c4a268 70%,#9a7a44 100%);
+  --ink-grad:linear-gradient(145deg,#0f2620 0%,#234f44 60%,#173a32 100%);
+  --line:rgba(20,48,42,.13); --line-2:rgba(20,48,42,.24);
+}
+
+/* ---- D. 와인 · 로즈골드 : 부드럽고 품위 있는 느낌 ---- */
+html[data-theme="d"]{
+  --ink:#3a1520; --ink-2:#4a1b29; --ink-3:#5f2434; --ink-deep:#260d15; --ink-rgb:58,21,32;
+  --paper:#f8f3f0; --paper-2:#efe5e1; --champ:#fbf0ec; --top-rgb:248,243,240;
+  --gold:#8f4d54; --gold-l:#d8a8a0; --gold-d:#753a42;
+  --acc-l:#f0cfc7; --acc-l2:#f6ddd6; --acc-m:#cf968f; --acc-m2:#e0b7b0;
+  --acc-rgb:207,150,143; --acc2-rgb:143,77,84;
+  --gold-grad:linear-gradient(120deg,#a05a62 0%,#f3d6cf 45%,#cf968f 70%,#a05a62 100%);
+  --ink-grad:linear-gradient(145deg,#2c0f18 0%,#5a2232 60%,#3f1722 100%);
+  --line:rgba(58,21,32,.12); --line-2:rgba(58,21,32,.22);
+}
+html[data-theme] .top{background:rgba(var(--top-rgb),.94)}
+html[data-theme] .top.scrolled{background:rgba(var(--top-rgb),.98)}
+
+/* ---- 분위기 고르기 버튼 (예시 홈페이지에만) ---- */
+.theme-pick{position:fixed;left:10px;bottom:84px;z-index:99;display:flex;align-items:center;gap:6px;background:#fff;border:1px solid rgba(0,0,0,.14);box-shadow:0 8px 26px rgba(0,0,0,.16);padding:6px 8px;font-size:12px;color:#333}
+.theme-pick b{font-weight:600;margin-right:2px;white-space:nowrap}
+.theme-pick button{font:inherit;display:flex;align-items:center;gap:5px;border:1px solid #ddd;background:#fff;padding:5px 8px;cursor:pointer;color:#333;white-space:nowrap}
+.theme-pick button i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.theme-pick button.on{border-color:#111;background:#111;color:#fff}
+.theme-pick .t-name{display:none}
+@media (min-width:900px){.theme-pick{left:14px;bottom:14px;padding:8px 10px;font-size:12.5px}.theme-pick .t-name{display:inline}}

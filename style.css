@@ -728,6 +728,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   .dock .d-top:hover{background:var(--champ);color:var(--gold-d)}
 }
 
+/* 사진 비율 지키기 (12/14): 폭만 줄고 높이가 그대로라 세로로 길쭉해지던 문제 */
+img{height:auto}
+.profile-photo img,.brand-photo img{height:auto;aspect-ratio:auto}
+
 
 /* =========================================================
    예시 사이트 하위 쪽 (2026-12-14) — 분야 · 해결사례 목록 · 사례 글 · 상담문의
@@ -1013,3 +1017,11 @@ a[href^="tel"].btn:hover .tel-ico,.dock .d-call:hover .tel-ico{animation:none}
 
 /* 화면 폭이 좁은 PC(900~1239)에서는 상담 배너를 오른쪽 아래로 내려 본문을 가리지 않게 */
 @media (min-width:900px) and (max-width:1239px){.dock,.dock.show{top:auto;bottom:24px;transform:none}}
+
+/* 변호사 소개 사진: 비율은 그대로 두고, PC에서는 글 높이만큼 채움 (늘이지 않고 양옆 흰 배경만 잘라 냄) */
+@media (min-width:900px){
+  .profile-grid{align-items:stretch}
+  .profile-photo{display:flex;min-height:560px}
+  .profile-photo img{width:100%;max-width:none;height:100%;object-fit:cover;object-position:50% 0}
+  .profile-copy{align-self:center}
+}

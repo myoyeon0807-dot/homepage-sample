@@ -1043,6 +1043,13 @@ a[href^="tel"].btn:hover .tel-ico,.dock .d-call:hover .tel-ico{animation:none}
   .c-photo img{position:relative;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
 }
 
+/* ---- 사무소 로고 ---- */
+.logo-img{height:30px;width:auto;display:block}
+footer .logo-img{height:34px}
+@media (min-width:1080px){.logo-img{height:38px}.top.scrolled .logo-img{height:32px}.logo-img{transition:height .3s var(--ease2)}}
+.logo:hover .logo-img{opacity:.82}
+.logo-img{transition:opacity .3s var(--ease2),height .3s var(--ease2)}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

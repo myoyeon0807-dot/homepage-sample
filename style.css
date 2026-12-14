@@ -1050,6 +1050,62 @@ footer .logo-img{height:34px}
 .logo:hover .logo-img{opacity:.82}
 .logo-img{transition:opacity .3s var(--ease2),height .3s var(--ease2)}
 
+/* =========================================================
+   자가진단 (2026-12-14) — 한 화면에 질문 하나, 큰 버튼
+   ========================================================= */
+.quiz-sec{background:#fff;padding-top:48px!important}
+.quiz{max-width:720px;margin:0 auto;min-height:420px}
+.quiz-foot{max-width:720px;margin:22px auto 0;font-size:13.5px;color:var(--muted);text-align:center}
+.qz-start h2,.qz-result h2{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.4;color:var(--ink);letter-spacing:-.03em}
+.qz-start p{margin-top:14px;color:var(--text)}
+.qz-points{margin:22px 0 26px;border-top:1px solid var(--ink)}
+.qz-points li{position:relative;padding:13px 0 13px 28px;border-bottom:1px solid var(--line);font-size:15.5px}
+.qz-points li::before{content:"";position:absolute;left:4px;top:19px;width:11px;height:6px;border-left:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:rotate(-45deg)}
+.qz-go{width:100%}
+.qz-note{margin-top:20px;font-size:13.5px;color:var(--muted)}
+.qz-top{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--muted)}
+.qz-back{font:inherit;background:none;border:0;color:var(--ink);cursor:pointer;padding:8px 0}
+.qz-back:disabled{opacity:.3;cursor:default}
+.qz-count{font-family:var(--latin);font-size:18px;color:var(--gold)}
+.qz-bar{height:2px;background:var(--line);margin:8px 0 30px}
+.qz-bar i{display:block;height:100%;background:var(--gold-grad);transition:width .4s var(--ease2)}
+.qz-q{font-family:var(--serif);font-weight:500;font-size:25px;line-height:1.45;color:var(--ink);letter-spacing:-.02em;outline:none}
+.qz-help{margin-top:8px;font-size:14.5px;color:var(--muted)}
+.qz-opts{display:grid;gap:10px;margin-top:24px}
+.qz-opt{font:inherit;text-align:left;background:var(--paper);border:1px solid var(--line);padding:18px 20px;min-height:62px;cursor:pointer;color:var(--ink);display:grid;gap:2px;transition:border-color .3s var(--ease2),background .3s var(--ease2),transform .15s}
+.qz-opt b{font-weight:600;font-size:16.5px}
+.qz-opt small{font-size:13.5px;color:var(--muted)}
+.qz-opt.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.qz-opt.on small{color:rgba(255,255,255,.65)}
+.qz-opt:active{transform:scale(.99)}
+@media (hover:hover){.qz-opt:hover{border-color:var(--gold);background:var(--champ)}.qz-opt.on:hover{background:var(--ink)}}
+.qz-result h2{margin-top:4px}
+.qz-body{margin-top:16px;padding:20px 22px;background:var(--champ);border-left:2px solid var(--gold);font-size:15.5px}
+.qz-result.tone-high .qz-body{background:#fff7f2;border-left-color:#b0522a}
+.qz-result h3{font-family:var(--serif);font-weight:500;font-size:20px;color:var(--ink);margin:34px 0 12px;padding-top:22px;border-top:1px solid var(--line)}
+.qz-todo{counter-reset:t;display:grid;gap:8px}
+.qz-todo li{counter-increment:t;position:relative;padding:16px 18px 16px 58px;background:var(--paper);border:1px solid var(--line);font-size:15.5px}
+.qz-todo li::before{content:"0" counter(t);position:absolute;left:18px;top:13px;font-family:var(--latin);font-style:italic;font-size:22px;color:var(--gold)}
+.qz-extra li{position:relative;padding:11px 0 11px 22px;border-bottom:1px solid var(--line);font-size:15px}
+.qz-extra li::before{content:"";position:absolute;left:2px;top:22px;width:10px;height:1px;background:var(--gold)}
+.qz-cta{margin-top:34px;padding:26px 24px;background:#fffde6;border:2px solid var(--kakao)}
+.qz-cta>b{display:block;font-family:var(--serif);font-weight:500;font-size:19px;color:var(--ink)}
+.qz-cta p{margin-top:6px;font-size:14.5px;color:var(--muted)}
+.qz-btns{display:grid;gap:10px;margin-top:16px}
+.qz-copied{color:#1c6b3a!important;font-weight:600}
+.qz-mine{margin-top:18px;border:1px solid var(--line)}
+.qz-mine summary{cursor:pointer;padding:14px 18px;font-size:14.5px;color:var(--muted)}
+.qz-mine pre{white-space:pre-wrap;font:inherit;font-size:14px;padding:0 18px 16px;color:var(--text)}
+.qz-again{font:inherit;margin-top:18px;background:none;border:0;border-bottom:1px solid var(--gold);color:var(--gold);cursor:pointer;padding:4px 0;font-size:14.5px}
+@media (min-width:900px){.qz-start h2,.qz-result h2{font-size:36px}.qz-q{font-size:30px}.qz-btns{grid-template-columns:1.3fr 1fr}.quiz-sec{padding-top:72px!important}}
+/* 자가진단 쪽은 위쪽 제목 띠를 낮게 (질문이 바로 보이게) */
+.page-head.slim{padding:26px 0 24px!important}
+.page-head.slim .eyebrow,.page-head.slim .page-lead{display:none}
+.page-head.slim .crumb{margin-bottom:10px}
+.page-head.slim .page-title{font-size:22px}
+.page-head.slim::after{display:none}
+@media (min-width:900px){.page-head.slim{padding:36px 0 32px!important}.page-head.slim .page-title{font-size:28px}}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

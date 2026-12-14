@@ -1120,6 +1120,36 @@ footer .logo-img{height:34px}
 html[data-theme="c"] .kicker{color:#5f4a22}
 html[data-theme="c"] .kicker .rule{background:#5f4a22}
 
+/* ---- 12/14 휴대폰에서도 사진이 잘 보이게 ---- */
+@media (max-width:899px){
+  /* 첫 화면: 맨 위에 큰 사진 → 제목 → 버튼 */
+  .hero{background:linear-gradient(180deg,#d4cbbc 0,#d4cbbc 250px,#e6dfd3 330px,#efe9df 460px)}
+  .hero::before{display:none}
+  .hero-photo{display:block;order:-1;position:relative;margin:0 -22px;height:300px;overflow:hidden}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 72%,transparent 100%)}
+  .hero-sign{left:22px;bottom:18px;padding:10px 16px}
+  .hero-sign .en{font-size:19px}
+  .hero-copy{padding:8px 0 30px}
+  .kicker{margin-bottom:16px}
+  .hero-face{display:none}
+  .hero-name{margin-top:16px}
+  .hero .lead{margin-top:12px}
+  .hero-cta{margin-top:22px}
+  /* 변호사 소개: 사진을 화면 폭에 맞춰 크게 */
+  .profile-photo{margin:0 -22px}
+  .profile-photo img{width:100%;max-height:none;height:380px;object-fit:cover;object-position:50% 6%}
+  /* 상담 구역: 사진을 위에 */
+  .c-photo{display:block;height:320px;overflow:hidden;margin-bottom:4px}
+  .c-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 10%}
+}
+@media (max-width:899px){
+  .hero{background:linear-gradient(180deg,#d4cbbc 0,#d4cbbc 210px,#e6dfd3 290px,#efe9df 420px)}
+  .hero-photo{height:256px}
+  .hero h1{font-size:32px}
+  .hero-name small{display:none}
+  .hero-cta{margin-top:18px}
+}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

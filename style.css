@@ -1026,6 +1026,23 @@ a[href^="tel"].btn:hover .tel-ico,.dock .d-call:hover .tel-ico{animation:none}
   .profile-copy{align-self:center}
 }
 
+/* ---- 새 프로필 사진(12/14 촬영본) 자리 맞춤 ---- */
+.hero{background:linear-gradient(90deg,#ebe8e3 0%,#e9e6e1 50%,#f5f3ee 84%,#fcfbf7 100%)}
+.hero::before{background:radial-gradient(ellipse at 74% 30%,rgba(255,255,255,.5),transparent 62%)}
+.hero-face{object-position:50% 30%}
+.byline img{object-position:50% 30%}
+.profile{background:linear-gradient(90deg,#f0eae4 0%,#f0eae4 45%,var(--paper) 45%)}
+@media (max-width:899px){.profile{background:var(--paper)}.profile-photo{background:#f0eae4}}
+@media (min-width:900px){.profile-photo img{object-position:50% 8%}}
+/* 상담 구역: 왼쪽에 사진 (PC에서만) */
+.c-photo{display:none}
+@media (min-width:900px){
+  .contact-grid.with-photo{grid-template-columns:.82fr 1fr;gap:56px;align-items:stretch;max-width:1040px;margin:0 auto}
+  .c-photo{display:block;position:relative}
+  .c-photo::before{content:"";position:absolute;inset:16px -16px -16px 16px;border:1px solid rgba(var(--acc-rgb),.5)}
+  .c-photo img{position:relative;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

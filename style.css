@@ -1106,6 +1106,14 @@ footer .logo-img{height:34px}
 .page-head.slim::after{display:none}
 @media (min-width:900px){.page-head.slim{padding:36px 0 32px!important}.page-head.slim .page-title{font-size:28px}}
 
+/* ---- 12/14 사진 자리 바꿈: 첫 화면 = 팔짱 사진(베이지 배경), 상담 구역 = 앉아 웃는 사진 ---- */
+.hero{background:linear-gradient(90deg,#efe9df 0%,#e3dbce 36%,#d4cbbc 54%,#d4cbbc 100%)}
+.hero::before{background:radial-gradient(ellipse at 22% 40%,rgba(255,255,255,.45),transparent 60%)}
+.kicker{color:#6f5527}.kicker .rule{background:#6f5527}
+.hero .lead{color:#3f3d38}.hero-note{color:#5d5a53}
+.hero-face,.byline img{object-position:50% 50%}
+@media (min-width:900px){.c-photo img{object-position:50% 6%}}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

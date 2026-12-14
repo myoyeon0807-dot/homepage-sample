@@ -1114,6 +1114,12 @@ footer .logo-img{height:34px}
 .hero-face,.byline img{object-position:50% 50%}
 @media (min-width:900px){.c-photo img{object-position:50% 6%}}
 
+/* ---- 12/14 분위기 고정: 딥그린 · 브라스 ---- */
+.draft-flag{left:10px;right:auto;top:auto;bottom:10px;background:rgba(20,48,42,.82)}
+@media (max-width:899px){.draft-flag{bottom:calc(72px + env(safe-area-inset-bottom))}}
+html[data-theme="c"] .kicker{color:#5f4a22}
+html[data-theme="c"] .kicker .rule{background:#5f4a22}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

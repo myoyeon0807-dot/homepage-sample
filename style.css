@@ -1275,6 +1275,24 @@ html[data-theme="c"] .kicker .rule{background:#5f4a22}
 @media (prefers-reduced-motion:reduce){.ov-sit .self-check .arrow-line,.ov-sit .self-check .arrow-line::before,.ov-sit .self-check .arrow-line::after{animation:none !important}}
 @media (max-width:639px){.ov-sit .self-check b{font-size:18px}.ov-sit .self-check{padding:20px 20px}}
 
+/* ---- 12/15 자가진단 띠 호버: 화살표 쪽으로 물결이 흐르는 느낌 (앞의 화살표 미끄러짐·금빛 이동은 끔) ---- */
+.ov-sit .self-check>*{position:relative;z-index:1}
+.ov-sit .self-check::before,.ov-sit .self-check::after{content:"";display:block !important;position:absolute;left:0;right:0;bottom:0;top:auto;width:auto;transform:none;pointer-events:none;opacity:0;transition:opacity .5s ease;background-repeat:repeat-x;background-position:0 100%;z-index:0}
+.ov-sit .self-check::before{height:100%;background-size:260px 100%;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 100' preserveAspectRatio='none'%3E%3Cpath d='M0 58 C43 34 87 34 130 58 S217 82 260 58 V100 H0Z' fill='%23fff' fill-opacity='.2'/%3E%3C/svg%3E")}
+.ov-sit .self-check::after{height:100%;background-size:180px 100%;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 100' preserveAspectRatio='none'%3E%3Cpath d='M0 72 C30 56 60 56 90 72 S150 88 180 72 V100 H0Z' fill='%23fff' fill-opacity='.26'/%3E%3Cpath d='M0 40 C30 30 60 30 90 40 S150 50 180 40' fill='none' stroke='%23fff' stroke-opacity='.3' stroke-width='1.2'/%3E%3C/svg%3E")}
+@keyframes waveA{from{background-position:0 100%}to{background-position:260px 100%}}
+@keyframes waveB{from{background-position:0 100%}to{background-position:180px 100%}}
+@keyframes arrowBob{0%,100%{transform:translateX(4px)}50%{transform:translateX(9px)}}
+@media (hover:hover){
+  .ov-sit .self-check:hover{background-position:0 0;transform:translateY(-2px)}
+  .ov-sit .self-check:hover::before{opacity:1;animation:waveA 3.2s linear infinite;transform:none;transition:opacity .5s ease}
+  .ov-sit .self-check:hover::after{opacity:1;animation:waveB 1.9s linear infinite;transform:none;transition:opacity .5s ease}
+  .ov-sit .self-check:hover .arrow-line{animation:arrowBob 1.9s ease-in-out infinite;transform:none}
+  .ov-sit .self-check:hover .arrow-line::before{animation:none}
+  .ov-sit .self-check:hover .arrow-line::after{animation:none;transform:rotate(45deg)}
+}
+@media (prefers-reduced-motion:reduce){.ov-sit .self-check::before,.ov-sit .self-check::after{animation:none !important}}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

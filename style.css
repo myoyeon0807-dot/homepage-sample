@@ -1150,6 +1150,72 @@ html[data-theme="c"] .kicker .rule{background:#5f4a22}
   .hero-cta{margin-top:18px}
 }
 
+/* ---- 12/15 한눈에 보기: 사고 유형 · 지금 상황 · 사건 진행 절차 ---- */
+.ov{padding:56px 0}
+.ov-type{background:#fff}
+.ov-sit{background:var(--paper-2)}
+.ov-proc{background:#fff;border-bottom:1px solid var(--line)}
+.ov-grid{display:grid;gap:26px}
+.ov-eye{display:block;font-size:13px;letter-spacing:.14em;color:var(--gold);font-weight:600;margin-bottom:10px}
+.ov-head h2{font-family:var(--serif);font-weight:600;font-size:27px;line-height:1.35;color:var(--ink);letter-spacing:-.01em}
+.ov-head p{margin-top:12px;font-size:15.5px;line-height:1.7;color:rgba(var(--ink-rgb),.72)}
+.pc-br{display:none}
+.ov-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.oc{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:104px;padding:16px 8px;background:#fff;border:1px solid var(--line);border-radius:10px;text-align:center;color:var(--ink);font-weight:600;font-size:15.5px;line-height:1.45;box-shadow:0 2px 8px rgba(var(--ink-rgb),.05);transition:transform .35s var(--ease2,ease),box-shadow .35s,border-color .35s,background .35s,color .35s}
+.oi{width:34px;height:34px;color:var(--ink);transition:color .35s}
+.ov-sit .oc{min-height:132px}
+.ov-sit .ov-cards .oc:last-child{grid-column:1/-1;min-height:104px}
+@media (hover:hover){
+  .oc:hover{transform:translateY(-4px);background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:0 14px 28px rgba(var(--ink-rgb),.22)}
+  .oc:hover .oi{color:var(--acc-l)}
+}
+.ov-sit .self-check{margin-top:14px;border-radius:10px}
+/* 진행 절차 흐름도: 휴대폰은 세로 줄 */
+.pflow{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.pf{position:relative;padding:0 0 26px 74px;min-height:86px}
+.pf::before{content:"";position:absolute;left:28px;top:58px;bottom:0;width:0;border-left:2px dotted var(--acc-m)}
+.pf:last-child::before{display:none}
+.pf:last-child{padding-bottom:0}
+.pf-ico{position:absolute;left:0;top:0;width:58px;height:58px;border-radius:50%;background:var(--champ);border:1px solid var(--line-2);display:grid;place-items:center}
+.pf-ico .oi{width:30px;height:30px}
+.pf b{display:inline-block;font-size:18px;color:var(--ink);font-weight:700}
+.pf small{display:inline-block;margin-left:6px;font-size:14px;color:rgba(var(--ink-rgb),.6)}
+.pf p{margin-top:4px;font-size:15px;line-height:1.6;color:rgba(var(--ink-rgb),.78)}
+.pf-law{margin-top:8px;padding:9px 12px;background:var(--paper);border-left:3px solid var(--gold-l);font-size:14.5px;color:var(--ink);line-height:1.5}
+.pf-law i{display:block;font-style:normal;font-size:12.5px;font-weight:700;color:var(--gold);letter-spacing:.04em;margin-bottom:2px}
+.pf-flag{display:inline-block;margin:0 8px 4px 0;padding:2px 9px;border-radius:99px;background:var(--ink);color:var(--acc-l);font-style:normal;font-size:12.5px;font-weight:700;vertical-align:middle}
+.pf.key .pf-ico{background:var(--ink);border-color:var(--ink)}
+.pf.key .pf-ico .oi{color:var(--acc-l)}
+.ov-note{margin-top:16px;font-size:13.5px;color:rgba(var(--ink-rgb),.6);line-height:1.6}
+@media (min-width:640px){
+  .ov-cards{grid-template-columns:repeat(3,1fr)}
+  .ov-sit .ov-cards .oc:last-child{grid-column:auto;min-height:132px}
+}
+@media (min-width:1000px){
+  .ov{padding:64px 0}
+  .ov-grid{grid-template-columns:270px 1fr;gap:40px;align-items:start}
+  .pc-br{display:inline}
+  .ov-head h2{font-size:29px}
+  .ov-cards.c5{grid-template-columns:repeat(5,1fr);gap:14px}
+  .oc{min-height:108px}
+  .ov-sit .oc,.ov-sit .ov-cards .oc:last-child{min-height:150px}
+  /* 가로 흐름도 */
+  .pflow{grid-template-columns:repeat(5,1fr);gap:0}
+  .pf{padding:0 9px;text-align:center;min-height:0;display:flex;flex-direction:column;align-items:center}
+  .pf::before{left:calc(50% + 44px);right:calc(-50% + 44px);top:33px;bottom:auto;width:auto;border-left:0;border-top:2px dotted var(--acc-m)}
+  .pf::after{content:"";position:absolute;right:calc(-50% + 40px);top:28px;border:6px solid transparent;border-left-color:var(--acc-m)}
+  .pf:last-child::after{display:none}
+  .pf-ico{position:static;width:68px;height:68px;margin-bottom:14px;flex:none}
+  .pf-ico .oi{width:34px;height:34px}
+  .pf-flag{position:absolute;top:-22px;left:50%;transform:translateX(-50%);margin:0;white-space:nowrap}
+  .pf small{display:block;margin:2px 0 0}
+  .pf p{font-size:14.5px;min-height:92px;margin-top:10px}
+  .pf-law{margin-top:auto;width:100%;border-left:0;border-top:3px solid var(--gold-l);text-align:center;min-height:86px}
+  .ov-proc .ov-grid{padding-top:10px}
+}
+.ov-type .oc{min-height:92px}
+@media (min-width:1000px){.ov-grid{grid-template-columns:292px 1fr;gap:34px}.ov-head h2{font-size:26px}.ov-type .oc{min-height:108px}}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

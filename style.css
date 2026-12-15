@@ -1247,6 +1247,34 @@ html[data-theme="c"] .kicker .rule{background:#5f4a22}
 @media (hover:hover){.case.has-thumb:hover .case-thumb img{transform:scale(1.05)}}
 .case-thumb em{display:none}
 
+/* ---- 12/15 사고 유형 3×3 · 자가진단 띠(브라스) · 화살표 움직임 ---- */
+.ov-cards.c3{grid-template-columns:repeat(3,1fr);gap:8px}
+.ov-cards.c3 .oc{min-height:96px;padding:14px 4px;font-size:14px;gap:8px}
+.ov-cards.c3 .oi{width:30px;height:30px}
+@media (min-width:640px){.ov-cards.c3{gap:12px}.ov-cards.c3 .oc{font-size:15.5px;min-height:108px}}
+@media (min-width:1000px){.ov-cards.c3{gap:14px}.ov-cards.c3 .oc{min-height:112px;font-size:16.5px;gap:11px}.ov-cards.c3 .oi{width:36px;height:36px}}
+/* 자가진단 띠 */
+.ov-sit .self-check{background:linear-gradient(115deg,#b8944f 0%,#e9d6a6 46%,#cfae6e 78%,#b8944f 100%);background-size:180% 100%;background-position:0 0;color:var(--ink-deep);border:1px solid rgba(var(--ink-rgb),.18);box-shadow:0 10px 26px rgba(var(--acc2-rgb),.28);padding:24px 26px;transition:background-position .7s var(--ease2,ease),transform .35s var(--ease2,ease),box-shadow .35s}
+.ov-sit .self-check b{color:var(--ink-deep);font-weight:700;font-size:20px}
+.ov-sit .self-check small{color:rgba(var(--ink-rgb),.82);font-size:14.5px}
+.ov-sit .self-check .arrow-line{width:52px;height:52px;border-radius:50%;background:var(--ink);overflow:hidden;box-shadow:0 4px 12px rgba(var(--ink-rgb),.3);transition:transform .45s var(--ease2,ease),background .35s}
+.ov-sit .self-check .arrow-line::before{content:"";position:absolute;left:15px;top:25px;width:22px;height:2px;background:var(--acc-l);border-radius:2px}
+.ov-sit .self-check .arrow-line::after{right:15px;top:21px;width:9px;height:9px;border-top:2px solid var(--acc-l);border-right:2px solid var(--acc-l)}
+@keyframes arrowNudge{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+@keyframes arrowGlide{0%{transform:translateX(0);opacity:1}45%{transform:translateX(30px);opacity:0}46%{transform:translateX(-30px);opacity:0}100%{transform:translateX(0);opacity:1}}
+@keyframes arrowGlideHead{0%{transform:translateX(0) rotate(45deg);opacity:1}45%{transform:translateX(30px) rotate(45deg);opacity:0}46%{transform:translateX(-30px) rotate(45deg);opacity:0}100%{transform:translateX(0) rotate(45deg);opacity:1}}
+.ov-sit .self-check .arrow-line{animation:arrowNudge 2.2s ease-in-out infinite}
+@media (hover:hover){
+  .ov-sit .self-check:hover{background:linear-gradient(115deg,#b8944f 0%,#e9d6a6 46%,#cfae6e 78%,#b8944f 100%);background-size:180% 100%;background-position:100% 0;transform:translateY(-3px);box-shadow:0 18px 36px rgba(var(--acc2-rgb),.36)}
+  .ov-sit .self-check:hover .arrow-line{width:52px;animation:none;transform:translateX(6px) scale(1.06);background:var(--ink-deep)}
+  .ov-sit .self-check:hover .arrow-line::before{animation:arrowGlide .9s var(--ease2,ease) infinite}
+  .ov-sit .self-check:hover .arrow-line::after{animation:arrowGlideHead .9s var(--ease2,ease) infinite}
+}
+.ov-sit .self-check:active{transform:translateY(1px) scale(.985);box-shadow:0 4px 12px rgba(var(--acc2-rgb),.3);transition-duration:.12s}
+.oc:active{transform:translateY(0) scale(.97);transition-duration:.12s}
+@media (prefers-reduced-motion:reduce){.ov-sit .self-check .arrow-line,.ov-sit .self-check .arrow-line::before,.ov-sit .self-check .arrow-line::after{animation:none !important}}
+@media (max-width:639px){.ov-sit .self-check b{font-size:18px}.ov-sit .self-check{padding:20px 20px}}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

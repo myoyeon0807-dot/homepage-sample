@@ -1216,6 +1216,37 @@ html[data-theme="c"] .kicker .rule{background:#5f4a22}
 .ov-type .oc{min-height:92px}
 @media (min-width:1000px){.ov-grid{grid-template-columns:292px 1fr;gap:34px}.ov-head h2{font-size:26px}.ov-type .oc{min-height:108px}}
 
+/* ---- 12/15 유튜브 미리보기 · 해결사례 이미지 ---- */
+.media-grid{grid-template-columns:1fr !important;gap:64px}
+.yt{display:grid;gap:22px;margin-top:30px}
+.yt a{display:block;color:var(--ink)}
+.yt-pic{position:relative;display:block;overflow:hidden;border-radius:10px;background:var(--ink-deep);box-shadow:0 6px 18px rgba(var(--ink-rgb),.16)}
+.yt-pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease2,ease)}
+.yt-long .yt-pic{aspect-ratio:16/9}
+.yt-short .yt-pic{aspect-ratio:9/16}
+.yt-play{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(0,0,0,.55);border:2px solid rgba(255,255,255,.85);transition:background .3s,transform .3s}
+.yt-play::after{content:"";position:absolute;left:23px;top:17px;border:11px solid transparent;border-left:17px solid #fff;border-right:0}
+.yt-short .yt-play{width:42px;height:42px;margin:-21px 0 0 -21px}
+.yt-short .yt-play::after{left:16px;top:12px;border-width:8px;border-left-width:13px}
+.yt b{display:block;margin-top:12px;font-size:16px;line-height:1.5;font-weight:600}
+.yt-long b{font-size:19px}
+.yt-shorts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.yt-short b{font-size:14.5px}
+.yt-all{display:inline-block;margin-top:22px;font-size:15px;font-weight:600;color:var(--gold-d);border-bottom:1px solid var(--gold-l);padding-bottom:3px}
+@media (hover:hover){.yt a:hover img{transform:scale(1.05)}.yt a:hover .yt-play{background:#e02f2f;transform:scale(1.08)}.yt a:hover b{color:var(--gold-d)}}
+@media (min-width:900px){
+  .yt{grid-template-columns:1.25fr 1fr;gap:28px;align-items:start}
+  .yt-shorts{grid-template-columns:repeat(4,1fr);gap:12px}
+  .yt-short b{font-size:13.5px}
+}
+.case.has-thumb{padding-top:0;border-top:0;overflow:hidden}
+.case-thumb{position:relative;display:block;margin:0 -34px 24px;aspect-ratio:3/2;overflow:hidden;background:var(--ink-deep)}
+.case-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease2,ease)}
+.case-thumb em{position:absolute;left:14px;bottom:14px;padding:5px 13px;background:var(--ink);color:var(--acc-l);font-style:normal;font-weight:700;font-size:14px;border-radius:99px}
+.case.has-thumb .result{font-size:26px;margin:8px 0 10px}
+@media (hover:hover){.case.has-thumb:hover .case-thumb img{transform:scale(1.05)}}
+.case-thumb em{display:none}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

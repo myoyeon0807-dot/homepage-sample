@@ -1293,6 +1293,9 @@ html[data-theme="c"] .kicker .rule{background:#5f4a22}
 }
 @media (prefers-reduced-motion:reduce){.ov-sit .self-check::before,.ov-sit .self-check::after{animation:none !important}}
 
+/* ---- 12/15 자가진단 띠: 물결 그림은 빼고 화살표 움직임만 유지 ---- */
+.ov-sit .self-check::before,.ov-sit .self-check::after,.ov-sit .self-check:hover::before,.ov-sit .self-check:hover::after{display:none !important;animation:none !important}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

@@ -1370,6 +1370,34 @@ html[data-theme="c"] .kicker .rule{background:#5f4a22}
 @media (min-width:1000px){.lp-grid{grid-template-columns:420px 1fr;gap:60px;align-items:center}.lp-cols{grid-template-columns:repeat(6,1fr)}.lp-cols>div{grid-column:span 2}.lp-cols>div:nth-child(n+4){grid-column:span 3}}
 .privacy h2{font-size:19px!important;margin:30px 0 6px!important;padding-top:20px!important}
 
+/* ---- 12/17 사례 카드(딥그린) · PC 빈 공간 줄이기 ---- */
+.case.ct{display:flex;flex-direction:column;padding:0 0 24px;border-top:0;border-radius:10px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.ct-top{position:relative;display:flex;align-items:center;min-height:176px;padding:24px;margin-bottom:22px;overflow:hidden;background:linear-gradient(125deg,var(--ink-deep) 0%,var(--ink) 55%,var(--ink-3) 100%);border-bottom:3px solid var(--acc-m)}
+.ct-txt{position:relative;z-index:1;max-width:62%}
+.ct-txt small{display:block;font-size:14px;line-height:1.5;color:var(--acc-l)}
+.ct-txt b{display:block;margin-top:8px;font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.25;color:#fff;word-break:keep-all}
+.ct-doc{position:absolute;right:22px;top:26px;width:118px;height:auto;border-radius:4px 4px 0 0;box-shadow:0 8px 22px rgba(0,0,0,.4);transition:transform .5s var(--ease2,ease)}
+.ct-ico{position:absolute;right:20px;top:50%;transform:translateY(-50%);width:96px;height:96px;border-radius:50%;border:1px solid rgba(var(--acc-rgb),.45);display:grid;place-items:center;transition:transform .5s var(--ease2,ease)}
+.ct-ico .oi{width:50px;height:50px;color:var(--acc-l)}
+.case.ct h3{min-height:0;padding:0 24px;font-family:var(--sans);font-weight:700;font-size:17.5px;line-height:1.5}
+.case.ct .ct-point{margin:10px 0 18px;padding:0 24px;font-size:15px;line-height:1.65;color:var(--muted)}
+.case.ct .ext{margin:auto 24px 0;font-size:14px;font-weight:600;color:var(--gold-d)}
+.case[hidden]{display:none!important}
+@media (hover:hover){.case.ct:hover .ct-doc{transform:translateY(-8px)}.case.ct:hover .ct-ico{transform:translateY(-50%) scale(1.08)}}
+.faq-ask{margin-top:30px;padding:24px;background:var(--paper);border:1px solid var(--line);border-radius:10px}
+.faq-ask b{display:block;font-size:17px;color:var(--ink)}
+.faq-ask p{margin:6px 0 16px;font-size:15px;color:var(--muted)}
+.faq-ask .btn{width:100%;justify-content:center}
+@media (max-width:899px){.faq-ask{display:none}}
+@media (min-width:900px){
+  main:not(.sub-main)>section:not(.hero):not(.ov):not(.profile){padding-top:84px;padding-bottom:84px}
+  main:not(.sub-main)>.media{padding-bottom:40px!important}
+  main:not(.sub-main)>.faq{padding-top:56px!important}
+  .media-grid{gap:56px}
+  .sub-main .rel{padding:72px 0}
+}
+@media (min-width:900px){.filters{display:grid!important;grid-template-columns:1fr!important;gap:12px}}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

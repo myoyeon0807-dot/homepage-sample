@@ -1421,6 +1421,11 @@ html[data-theme="c"] .kicker .rule{background:#5f4a22}
 @media (max-width:639px){.ov-sit .self-check{flex-direction:column;align-items:stretch;gap:16px}.sc-go{height:50px}}
 @media (prefers-reduced-motion:reduce){.sc-fill,.sc-go,.sc-go *{transition:none!important}}
 
+/* ---- 12/17 누를 수 있는 곳은 모두 손가락 모양 ---- */
+a[href],button,summary,select,label:has(input[type=checkbox]),label:has(input[type=radio]),input[type=checkbox],input[type=radio]{cursor:pointer}
+button:disabled{cursor:default}
+.quiz .eyebrow{font-variant-numeric:lining-nums}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

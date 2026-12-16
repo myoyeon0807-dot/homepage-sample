@@ -1398,6 +1398,29 @@ html[data-theme="c"] .kicker .rule{background:#5f4a22}
 }
 @media (min-width:900px){.filters{display:grid!important;grid-template-columns:1fr!important;gap:12px}}
 
+/* ---- 12/17 자가진단 띠 호버 3번: 딥그린이 채워지며 버튼이 펼쳐짐 ---- */
+.ov-sit .self-check>.sc-fill{position:absolute;inset:0;z-index:0;background:linear-gradient(115deg,var(--ink-deep),var(--ink) 60%,var(--ink-3));transform:translateX(-101%);transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.ov-sit .self-check b,.ov-sit .self-check small{transition:color .45s}
+.sc-go{flex:none;display:flex;align-items:center;justify-content:center;height:54px;min-width:54px;padding:0 15px;border-radius:27px;background:var(--ink);color:var(--acc-l);box-shadow:0 4px 12px rgba(var(--ink-rgb),.3);transition:background .45s,color .45s}
+.sc-go svg{flex:none;width:24px;height:24px;transition:transform .45s var(--ease2,ease)}
+.sc-t{max-width:0;overflow:hidden;white-space:nowrap;font-size:16px;font-weight:700;opacity:0;transition:max-width .55s cubic-bezier(.2,.7,.2,1),opacity .35s,margin .55s}
+@media (hover:hover){
+  .ov-sit .self-check:hover>.sc-fill{transform:none}
+  .ov-sit .self-check:hover b{color:#fff}
+  .ov-sit .self-check:hover small{color:var(--acc-l)}
+  .self-check:hover .sc-go{background:var(--acc-l);color:var(--ink-deep)}
+  .self-check:hover .sc-t{max-width:140px;opacity:1;margin:0 12px 0 10px}
+  .self-check:hover .sc-go svg{transform:translateX(3px)}
+}
+.ov-sit .self-check:focus-visible>.sc-fill{transform:none}
+.ov-sit .self-check:focus-visible b{color:#fff}
+.ov-sit .self-check:focus-visible small{color:var(--acc-l)}
+.self-check:focus-visible .sc-go{background:var(--acc-l);color:var(--ink-deep)}
+.self-check:focus-visible .sc-t{max-width:140px;opacity:1;margin:0 12px 0 10px}
+@media (max-width:899px),(hover:none){.sc-t{max-width:140px;opacity:1;margin:0 12px 0 10px}}
+@media (max-width:639px){.ov-sit .self-check{flex-direction:column;align-items:stretch;gap:16px}.sc-go{height:50px}}
+@media (prefers-reduced-motion:reduce){.sc-fill,.sc-go,.sc-go *{transition:none!important}}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

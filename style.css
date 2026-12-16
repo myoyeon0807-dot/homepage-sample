@@ -1324,6 +1324,52 @@ html[data-theme="c"] .kicker .rule{background:#5f4a22}
 .qz-cta>b{font-size:17px}
 @media (min-width:700px){.qz-fields{grid-template-columns:1fr 1fr}.qz-fields .wide{grid-column:1/-1}.qz-send{padding:32px 34px}}
 
+/* ---- 12/17 변호사 소개 · 처벌 기준 표 · 질문 답 · 개인정보 ---- */
+.pen{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.pen li{display:grid;gap:4px;padding:16px 4px;border-bottom:1px solid var(--line)}
+.pen .pen-h{display:none}
+.pen .pl-a{font-size:15px;color:var(--text)}
+.pen b{font-size:17px;font-weight:700;color:var(--gold-d);line-height:1.5}
+.pen small{font-size:13.5px;color:var(--muted)}
+.prose .pen-note{margin-top:14px;font-size:14.5px;line-height:1.75;color:var(--muted)}
+@media (min-width:760px){.pen li{grid-template-columns:1.15fr 1.25fr .9fr;gap:18px;align-items:center}.pen .pen-h{display:grid;padding:11px 4px;background:var(--paper);font-size:13.5px;color:var(--muted);font-weight:600}.pen b{font-size:16px}}
+.prose .law{line-height:1.8}
+.qa-acc{margin-top:28px}
+.qa-acc summary{display:flex;align-items:flex-start;gap:12px;font-family:var(--sans)!important;line-height:1.6}
+.qa-acc summary::before{display:none}
+.qa-acc .qa-city{flex:none;margin-top:1px}
+.qa-acc details p{padding:0 8px 24px 0}
+.qa-acc .more{white-space:nowrap;margin-left:4px}
+.law-more{margin-top:24px}
+.f-privacy{font-weight:700;color:#fff;border-bottom:1px solid rgba(255,255,255,.4)}
+.apply .agree span a,.agree a{text-decoration:underline}
+.flow-note{margin-top:26px;text-align:center;font-size:15.5px;color:var(--ink)}
+.flow-note a{font-weight:700;border-bottom:1px solid var(--gold)}
+@media (min-width:900px){.flow.five{grid-template-columns:repeat(5,1fr)}.flow.five li{padding:38px 20px 34px}}
+.lp-top{background:#fff;padding:56px 0}
+.lp-grid{display:grid;gap:30px}
+.lp-photo{background:#ece6e0;overflow:hidden;border-radius:10px}
+.lp-photo img{width:100%;height:100%;max-height:560px;object-fit:cover;object-position:50% 8%;display:block}
+.lp-copy h2{font-family:var(--serif);font-size:38px;font-weight:600;color:var(--ink)}
+.lp-copy h2 small{font-family:var(--sans);font-size:16px;font-weight:500;color:var(--muted);margin-left:8px}
+.lp-tag{margin-top:8px;color:var(--gold-d);font-weight:600;font-size:15px}
+.lp-msg{margin-top:20px;font-size:17px;line-height:1.85;color:var(--text)}
+.lp-points{list-style:none;padding:0;margin:26px 0 0;border-top:1px solid var(--ink)}
+.lp-points li{padding:15px 0;border-bottom:1px solid var(--line)}
+.lp-points b{display:block;font-size:17px;color:var(--ink)}
+.lp-points span{font-size:15px;color:var(--muted)}
+.lp-btns{display:grid;gap:10px;margin-top:26px}
+.lp-career{background:var(--paper-2);padding:64px 0}
+.lp-cols{display:grid;gap:16px;margin-top:30px}
+.lp-cols>div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px}
+.lp-cols h3{font-size:17px;color:var(--gold-d);margin-bottom:10px}
+.lp-cols ul{list-style:none;padding:0;margin:0}
+.lp-cols li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:15px;line-height:1.6}
+.lp-cols li:last-child{border-bottom:0}
+@media (min-width:640px){.lp-btns{grid-template-columns:1fr 1fr}.lp-cols{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.lp-grid{grid-template-columns:420px 1fr;gap:60px;align-items:center}.lp-cols{grid-template-columns:repeat(6,1fr)}.lp-cols>div{grid-column:span 2}.lp-cols>div:nth-child(n+4){grid-column:span 3}}
+.privacy h2{font-size:19px!important;margin:30px 0 6px!important;padding-top:20px!important}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

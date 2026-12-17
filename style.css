@@ -1426,6 +1426,25 @@ a[href],button,summary,select,label:has(input[type=checkbox]),label:has(input[ty
 button:disabled{cursor:default}
 .quiz .eyebrow{font-variant-numeric:lining-nums}
 
+/* ---- 12/17 자가진단 2판 결과 화면 ---- */
+.qz-urgent{display:grid;gap:14px;margin:22px 0 0;padding:20px 22px;background:var(--ink);border-radius:10px;color:#fff}
+.qz-urgent b{font-size:18px;color:#fff}
+.qz-urgent p{margin-top:4px;font-size:15px;color:var(--acc-l)}
+.qz-urgent .btn{justify-content:center;white-space:nowrap}
+@media (min-width:700px){.qz-urgent{grid-template-columns:1fr auto;align-items:center}}
+.qz-result .pen-note{margin-top:12px;font-size:14px;color:var(--muted);line-height:1.7}
+.qz-case{display:grid;gap:10px;border:1px solid var(--line);border-radius:10px;overflow:hidden;color:var(--ink)}
+.qz-case>span:first-child{padding:18px 22px;background:linear-gradient(125deg,var(--ink-deep),var(--ink-3))}
+.qz-case small{display:block;font-size:14px;color:var(--acc-l)}
+.qz-case b{display:block;margin-top:4px;font-family:var(--serif);font-size:25px;font-weight:600;color:#fff}
+.qz-case-t{padding:6px 22px 18px;font-weight:700;font-size:16.5px;line-height:1.55}
+.qz-case-t em{display:block;margin-top:8px;font-style:normal;font-size:14px;font-weight:600;color:var(--gold-d)}
+@media (min-width:700px){.qz-case{grid-template-columns:230px 1fr;align-items:center}.qz-case-t{padding:18px 22px}}
+.qz-more{margin-top:26px}
+.qz-more .more{font-weight:700;color:var(--gold-d)}
+.qz-agree a{text-decoration:underline;color:var(--acc-l)}
+.qz-end{display:flex;gap:22px;flex-wrap:wrap}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

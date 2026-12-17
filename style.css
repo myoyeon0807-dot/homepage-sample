@@ -1445,6 +1445,47 @@ button:disabled{cursor:default}
 .qz-agree a{text-decoration:underline;color:var(--acc-l)}
 .qz-end{display:flex;gap:22px;flex-wrap:wrap}
 
+/* ===== 12/17 분야별 영상 · 질문 모음 · 언론보도 ===== */
+.vds{display:grid;gap:22px;margin:18px 0 8px}
+.vd{display:grid;gap:16px;align-items:center}
+.vd-pic{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:var(--ink-deep)}
+.vd-pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.vd.tall{grid-template-columns:128px 1fr}
+.vd.tall .vd-pic{aspect-ratio:9/16}
+.vd.tall .yt-play{width:42px;height:42px;margin:-21px 0 0 -21px}
+.vd.tall .yt-play::after{left:16px;top:12px;border-width:8px;border-left-width:13px}
+.vd-txt b{display:block;font-size:17px;line-height:1.5;color:var(--ink)}
+.vd-txt p{margin:8px 0 0;font-size:15.5px;line-height:1.75}
+.vd-txt small{display:block;margin-top:8px;font-size:13.5px;color:var(--muted)}
+.vd-play{aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000}
+.vd-play iframe{width:100%;height:100%;border:0;display:block}
+.vd.on,.vd.tall.on{grid-template-columns:1fr}
+.vd.tall.on .vd-play{aspect-ratio:9/16;width:100%;max-width:320px}
+@media (min-width:700px){.vd{grid-template-columns:300px 1fr;gap:24px}.vd.tall{grid-template-columns:150px 1fr}}
+@media (hover:hover){.vd-pic:hover img{transform:scale(1.04)}.vd-pic:hover .yt-play{background:#e02f2f}}
+.fq-more{margin:18px 0 0}
+.fq{max-width:940px}
+.fq-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:34px}
+.fq-chips .chip{min-height:44px;font-size:14.5px}
+.fq-g{margin-bottom:44px}
+.fq-g[hidden]{display:none}
+.fq-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;padding-bottom:12px;border-bottom:1px solid var(--ink)}
+.fq-h h2{font-family:var(--serif);font-weight:500;font-size:23px;margin:0}
+.fq-ask{max-width:none}
+.press{padding:64px 0}
+.pr-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line-2)}
+.pr-list a{display:grid;gap:4px;padding:18px 4px;border-bottom:1px solid var(--line-2);color:var(--ink)}
+.pr-m{font-size:14px;font-weight:600;color:var(--gold-d)}
+.pr-list b{font-weight:600;font-size:16px;line-height:1.5}
+.pr-list small{font-size:13.5px;color:var(--muted)}
+@media (min-width:700px){.pr-list a{grid-template-columns:150px 1fr auto;align-items:baseline;gap:20px}}
+.pr-line{margin:26px 0 0;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
+.pr-line a{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;padding:15px 2px;font-size:15px;color:var(--ink)}
+.pr-line span{font-size:14px;font-weight:600;color:var(--gold-d)}
+.pr-line em{font-style:normal;font-size:14px;margin-left:auto}
+@media (hover:hover){.pr-list a:hover b,.pr-line a:hover em{color:var(--gold-d);text-decoration:underline;text-underline-offset:4px}}
+.fq .fq-ask{display:block;margin-top:8px}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

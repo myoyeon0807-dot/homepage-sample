@@ -1485,6 +1485,9 @@ button:disabled{cursor:default}
 .pr-line em{font-style:normal;font-size:14px;margin-left:auto}
 @media (hover:hover){.pr-list a:hover b,.pr-line a:hover em{color:var(--gold-d);text-decoration:underline;text-underline-offset:4px}}
 .fq .fq-ask{display:block;margin-top:8px}
+.qz-more{margin:-4px 0 18px;font-size:14.5px}
+.qz-more summary{display:inline-block;color:var(--gold-d);font-weight:600;border-bottom:1px solid var(--gold-l);padding:6px 0 2px;min-height:32px}
+.qz-more p{margin:10px 0 0;line-height:1.75;color:var(--muted)}
 
 
 /* =========================================================

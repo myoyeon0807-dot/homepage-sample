@@ -1489,6 +1489,15 @@ button:disabled{cursor:default}
 .qz-more summary{display:inline-block;color:var(--gold-d);font-weight:600;border-bottom:1px solid var(--gold-l);padding:6px 0 2px;min-height:32px}
 .qz-more p{margin:10px 0 0;line-height:1.75;color:var(--muted)}
 
+/* ===== 12/19 휴대폰 메인 길이 줄이기 (PC는 그대로) ===== */
+.hero-note.how{margin-top:6px}
+@media (max-width:699px){
+  #cases .case-grid > .case:nth-child(n+3){display:none}
+  .yt-shorts > .yt-short:nth-child(n+3){display:none}
+  #faq .faq-list > details:nth-of-type(n+5){display:none}
+  .contact-grid.with-photo .c-photo{display:none}
+}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

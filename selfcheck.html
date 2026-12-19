@@ -16,7 +16,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Noto+Serif+KR:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="icon" type="image/png" href="images/favicon.png">
-<link rel="stylesheet" href="style.css?v=12181422">
+<link rel="stylesheet" href="style.css?v=12191956">
 </head>
 <body>
 
@@ -229,6 +229,7 @@
     if(A.agree==='insonly') e.push('보험 처리는 치료비·수리비를 보상하는 것이고, <b>형사합의는 따로</b>입니다. 피해자가 처벌을 원하지 않는다는 뜻을 밝혔는지 확인해 보세요.');
     if((A.agree==='not'||A.agree==='ing'||A.agree==='insonly')&&hurt(A)) e.push((A.injury==='death'?'유족':'피해자')+'에게 직접 연락하기 부담스러우시면, 변호사가 대신 사과의 뜻과 합의 조건을 전달할 수 있습니다.');
     if(A.cam!=='y'&&A.stage!=='s0'&&A.stage!=='s1'&&A.injury!=='noacc') e.push('블랙박스가 없다면 이미 낸 사건 기록에 CCTV가 있는지 확인해 보세요.');
+    if(A.injury!=='noacc'&&/^[cem]$/.test(A.type)) e.push('음주·무면허·현장 이탈처럼 <b>여러 가지가 겹친 사고</b>라면 이 결과보다 무겁게 다뤄질 수 있습니다. 상담 때 모두 말씀해 주세요.');
     return e;
   }
   var URG={s1:['경찰 조사 전이라면 먼저 전화 주세요','조사 날짜를 정하기 전에 상의하는 것이 좋습니다.','경찰 출석일'],s3:['약식명령을 받으셨다면 날짜가 중요합니다','정식재판 청구는 받은 날부터 7일 안에 해야 합니다.','약식명령 받은 날'],s4:['재판을 앞두고 있다면 먼저 전화 주세요','준비할 시간을 확보하는 것이 중요합니다.','다음 재판일']};

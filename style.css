@@ -1498,6 +1498,10 @@ button:disabled{cursor:default}
   .contact-grid.with-photo .c-photo{display:none}
 }
 
+/* 12/20 사고 유형 그림을 새로 그리면서 조금 키움 */
+.ov-cards.c3 .oi{width:38px;height:38px}
+@media (min-width:1000px){.ov-cards.c3 .oi{width:46px;height:46px}.ov-cards.c3 .oc{min-height:124px}}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

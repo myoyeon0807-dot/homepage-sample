@@ -1649,6 +1649,14 @@ main h1,main h2,main h3,main h4,main summary,main .lead,main .sec-lead,main .pag
 .kp-pc .kp-steps strong,.kp-alt a{white-space:nowrap}
 .kp .kp-gopc{border-radius:8px}
 @media (max-width:379px){.kp-pc .kp-steps strong{white-space:normal}.kp-pc,.kp-card{min-width:0}.kp.is-pc .kp-pc{grid-template-columns:minmax(0,1fr)}.kp-card{padding:16px 14px}}
+/* 감사 인사 (해결사례 쪽 아래) */
+.thanks{padding-top:0}
+.thx{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:36px;align-items:center;margin:0}
+.thx img{display:block;width:100%;height:auto;border-radius:12px}
+.thx b{font-size:20px;color:var(--ink)}
+.thx p{margin-top:8px}
+.thx small{display:block;margin-top:16px;font-size:13.5px;line-height:1.65;color:var(--muted);text-wrap:pretty}
+@media (max-width:767px){.thx{grid-template-columns:1fr;gap:18px}.thx b{font-size:18px}}
 
 
 /* =========================================================

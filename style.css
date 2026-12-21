@@ -1595,6 +1595,14 @@ main h1,main h2,main h3,main h4,main summary,main .lead,main .sec-lead,main .pag
   .hero-sign .ko{margin-top:4px}
 }
 
+/* 12/21 변호사님: 맨 아래 사진(손 모은 사진)을 휴대폰에도 온전히 보이게 */
+@media (max-width:899px){
+  .contact-grid.with-photo{grid-template-columns:minmax(0,1fr)}
+  .contact-grid.with-photo .c-photo{display:block;height:auto;overflow:visible;margin:0 0 8px}
+  .contact-grid.with-photo .c-photo img{display:block;width:100%;max-width:460px;height:auto;margin:0 auto;object-fit:contain}
+}
+@media (max-width:359px){.contact .c-box{padding-left:16px;padding-right:16px}}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

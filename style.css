@@ -1608,6 +1608,22 @@ main h1,main h2,main h3,main h4,main summary,main .lead,main .sec-lead,main .pag
 @media (min-width:700px){.bb-steps{grid-template-columns:repeat(2,1fr)}}
 .bb-steps span{text-wrap:balance}
 .bb-fee{margin:0 0 36px;padding:16px 18px;background:var(--champ);border-left:3px solid var(--gold);font-size:15px;line-height:1.7;color:var(--ink)}
+.qz-soft small b{font-size:inherit;color:var(--ink)}
+
+/* 12/21 카카오톡 붙여넣기 안내 창 */
+.kp{position:fixed;inset:0;margin:auto;width:min(440px,calc(100% - 32px));height:fit-content;max-height:calc(100dvh - 32px);overflow:auto;padding:28px 24px 24px;border:0;border-radius:14px;background:#fff;color:var(--ink);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.kp::backdrop{background:rgba(10,24,21,.62)}
+.kp-x{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;background:none;font-size:26px;line-height:1;color:var(--muted);cursor:pointer}
+.kp-ok{font-weight:700;font-size:15px;color:#1c6b3a;padding-right:36px}
+.kp-ok.no{color:#a4322a}
+.kp h2{margin-top:6px;font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.4;letter-spacing:-.02em}
+.kp-steps{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.kp-steps li{display:flex;gap:12px;align-items:center;font-size:16px;line-height:1.5}
+.kp-steps li>b{flex:none;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:13.5px;display:grid;place-items:center}
+.kp-steps strong{font-weight:700;background:linear-gradient(transparent 60%,#ffe95c 60%)}
+.kp-lab{margin-top:18px;font-size:13.5px;color:var(--muted)}
+.kp-txt{margin-top:6px;padding:14px 16px;max-height:150px;overflow:auto;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;font:inherit;font-size:14px;line-height:1.65;background:var(--paper);border:1px solid var(--line);border-radius:8px;user-select:text}
+.kp-go{width:100%;margin-top:16px;border-radius:8px}
 
 
 /* =========================================================

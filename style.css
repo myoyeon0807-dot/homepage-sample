@@ -1532,6 +1532,24 @@ main h1,main h2,main h3,main h4,main summary,main .lead,main .sec-lead,main .pag
   .hero-copy .kicker{letter-spacing:.03em}
 }
 
+/* 12/21 새 프로필 사진: 이름표가 몸을 가리지 않게. 휴대폰은 사진을 길게 보이고 이름표는 사진 바로 아래 띠로 */
+.lp-photo{background:#f0eae4}
+@media (min-width:900px){.hero-sign{left:-52px}}
+@media (min-width:900px) and (max-width:999px){.hero-sign{display:none}}
+@media (max-width:899px){
+  .hero{background:#efe9df}
+  .hero-photo{height:auto;overflow:visible;background:#d4cbbc}
+  .hero-photo img{display:block;width:100%;height:auto;aspect-ratio:1/1.04;object-fit:cover;object-position:50% 0;-webkit-mask-image:none;mask-image:none}
+  .hero-sign{position:static;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;padding:12px 22px;background:var(--ink)}
+  .hero-sign .ko{margin-top:0}
+  .hero-copy{padding-top:26px}
+  .profile-photo img{height:auto;aspect-ratio:1/1.08;object-position:50% 0}
+}
+@media (min-width:600px) and (max-width:899px){
+  .hero-photo img{aspect-ratio:auto;height:480px;object-fit:contain;object-position:50% 100%}
+  .profile-photo img{aspect-ratio:auto;height:480px;object-fit:contain;object-position:50% 100%}
+}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

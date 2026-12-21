@@ -1603,6 +1603,12 @@ main h1,main h2,main h3,main h4,main summary,main .lead,main .sec-lead,main .pag
 }
 @media (max-width:359px){.contact .c-box{padding-left:16px;padding-right:16px}}
 
+/* 12/21 블랙박스: 영상 보내기 → 변호사 1차 의견 → 상담 (네 칸) */
+.bb-steps{margin-bottom:16px}
+@media (min-width:700px){.bb-steps{grid-template-columns:repeat(2,1fr)}}
+.bb-steps span{text-wrap:balance}
+.bb-fee{margin:0 0 36px;padding:16px 18px;background:var(--champ);border-left:3px solid var(--gold);font-size:15px;line-height:1.7;color:var(--ink)}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

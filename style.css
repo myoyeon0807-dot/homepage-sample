@@ -1560,6 +1560,33 @@ main h1,main h2,main h3,main h4,main summary,main .lead,main .sec-lead,main .pag
 .qz-urgent b,.qz-urgent p,.qz-soft small{text-wrap:balance}
 .lp-points b{text-wrap:balance}
 
+/* 12/21 블랙박스 영상 판독 요청 */
+.bb-steps{display:grid;gap:10px;list-style:none;margin:0 0 34px;padding:0}
+.bb-steps li{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--paper);border:1px solid var(--line);border-radius:10px;font-size:15px;color:var(--ink)}
+.bb-steps b{flex:none;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;font-size:14px;display:grid;place-items:center}
+.bb-form fieldset{border:0;padding:0;margin:0 0 30px;min-width:0}
+.bb-form legend,.bb-memo>span{font-weight:600;font-size:17.5px;color:var(--ink);padding:0;margin-bottom:12px}
+.bb-form small{font-weight:400;font-size:13.5px;color:var(--muted)}
+.bb-chips{display:flex;flex-wrap:wrap;gap:8px}
+.bb-chips button{font:inherit;font-size:15px;min-height:46px;padding:10px 16px;background:#fff;border:1px solid var(--line-2,#cfcabb);border-radius:24px;color:var(--ink);cursor:pointer;text-align:left}
+.bb-chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.bb-memo{display:grid}
+.bb-memo textarea{font:inherit;font-size:16px;width:100%;padding:14px 16px;border:1px solid var(--line-2,#cfcabb);border-radius:10px;background:#fff;color:var(--ink);resize:vertical}
+.bb-go{width:100%;margin-top:22px}
+.bb-err{margin-top:14px;color:#a4322a;font-weight:600}
+.bb-ok{margin-top:14px;color:#1c6b3a;font-weight:600}
+.bb-note{margin-top:12px;font-size:13.5px;color:var(--muted)}
+.bb-info{margin-top:52px;padding-top:36px;border-top:1px solid var(--line)}
+.bb-info h2{font-family:var(--serif);font-weight:500;font-size:22px;color:var(--ink);margin-bottom:10px}
+.bb-legal{margin-top:20px;font-size:13.5px;line-height:1.75;color:var(--muted)}
+.bb-legal a{text-decoration:underline}
+@media (min-width:700px){.bb-steps{grid-template-columns:repeat(3,1fr)}}
+.bb-band{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:12px;padding:20px 24px;background:var(--ink);border-radius:10px;color:#fff}
+.bb-band b{display:block;font-family:var(--serif);font-weight:500;font-size:19px}
+.bb-band small{display:block;margin-top:4px;font-size:14.5px;color:var(--acc-l)}
+.bb-band svg{flex:none;width:24px;height:24px;color:var(--acc-l)}
+.bb-form legend small{display:block;margin-top:2px}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

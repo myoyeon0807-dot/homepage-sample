@@ -1491,7 +1491,7 @@ button:disabled{cursor:default}
 .qz-more p{margin:10px 0 0;line-height:1.75;color:var(--muted)}
 
 /* ===== 12/19 휴대폰 메인 길이 줄이기 (PC는 그대로) ===== */
-.hero-note.how{margin-top:6px}
+.hero-note.hn-how{margin-top:6px}
 @media (max-width:699px){
   #cases .case-grid > .case:nth-child(n+3){display:none}
   .yt-shorts > .yt-short:nth-child(n+3){display:none}
@@ -1502,6 +1502,35 @@ button:disabled{cursor:default}
 /* 12/20 사고 유형 그림을 새로 그리면서 조금 키움 */
 .ov-cards.c3 .oi{width:38px;height:38px}
 @media (min-width:1000px){.ov-cards.c3 .oi{width:46px;height:46px}.ov-cards.c3 .oc{min-height:124px}}
+
+/* 12/21 노트북처럼 낮은 화면에서 첫 화면 글이 잘리던 것 고침: 높이를 고정하지 않고, 낮은 화면은 글자·간격을 조금 줄임 */
+@media (min-width:900px){
+  .hero-grid{height:auto;min-height:clamp(520px,calc(100vh - 84px - 132px),660px);max-height:none}
+  .hero-photo img{position:absolute;right:0;bottom:0;width:auto;height:100%;max-width:none}
+}
+@media (min-width:900px) and (max-height:880px){
+  .hero-copy{padding:26px 0 28px}
+  .hero-copy .kicker{margin-bottom:16px}
+  .hero h1{font-size:clamp(40px,3.5vw,48px)}
+  .hero-name{margin-top:16px;font-size:22px}
+  .hero .lead{margin-top:12px}
+  .hero-cta{margin-top:20px}
+  .hero-note{margin-top:12px}
+}
+
+/* 12/21 글자 줄 맞춤 (PC·휴대폰): 마지막 줄에 한두 글자만 남지 않게, 첫 화면 글은 왼쪽 선을 하나로 */
+main p,main li,main dd,main figcaption{text-wrap:pretty}
+main h1,main h2,main h3,main h4,main summary,main .lead,main .sec-lead,main .page-head p,main .ov-head p,main .pf p,main .case p,main .notice,main .qa-meta,main .hero-note{text-wrap:balance}
+.hero-copy .kicker .rule{display:none}
+.hero-note{line-height:1.6}
+.hero-note .hn-l{display:inline-block}
+.hero-note .hn-dot{white-space:pre}
+@media (max-width:899px){.hero-note.hn-how .hn-l{display:block}}
+@media (max-width:389px){
+  .hero-note .hn-dot{display:none}
+  .hero-note .hn-l{display:block}
+  .hero-copy .kicker{letter-spacing:.03em}
+}
 
 
 /* =========================================================

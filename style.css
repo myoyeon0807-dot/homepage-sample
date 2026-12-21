@@ -1624,6 +1624,31 @@ main h1,main h2,main h3,main h4,main summary,main .lead,main .sec-lead,main .pag
 .kp-lab{margin-top:18px;font-size:13.5px;color:var(--muted)}
 .kp-txt{margin-top:6px;padding:14px 16px;max-height:150px;overflow:auto;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;font:inherit;font-size:14px;line-height:1.65;background:var(--paper);border:1px solid var(--line);border-radius:8px;user-select:text}
 .kp-go{width:100%;margin-top:16px;border-radius:8px}
+/* 안내 창: PC는 왼쪽 PC 카카오톡·오른쪽 QR, 휴대폰은 붙여넣기 순서 */
+.kp .kp-m,.kp .kp-pc,.kp .kp-body,.kp .kp-alt,.kp .kp-ok,.kp .kp-go{display:none}
+.kp.has-txt .kp-ok,.kp.has-txt .kp-body,.kp.is-m .kp-m,.kp.is-pc .kp-alt{display:block}
+.kp.is-m .kp-go{display:flex}
+.kp.is-pc{width:min(680px,calc(100% - 32px))}
+.kp.is-pc h2{padding-right:36px}
+.kp.is-pc:not(.has-txt) h2{margin-top:0}
+.kp.is-pc .kp-pc{display:grid;grid-template-columns:1fr 226px;gap:14px;margin-top:18px}
+.kp-card{display:flex;flex-direction:column;padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.kp-h{font-size:16px;color:var(--ink)}
+.kp.is-pc .kp-steps{margin:14px 0 18px;gap:12px}
+.kp-steps span{text-wrap:balance}
+.kp-gopc{margin-top:auto;display:flex;justify-content:center;width:100%}
+.kp-qr{align-items:center;text-align:center}
+.kp-qr img{display:block;width:150px;height:150px;margin:14px 0 12px;border-radius:8px}
+.kp-qr p{font-size:13px;line-height:1.6;color:var(--muted);text-wrap:balance}
+.kp.is-pc .kp-txt{max-height:130px}
+.kp-alt{margin-top:16px;font-size:14px;line-height:1.65;color:var(--muted)}
+.kp-alt a{color:var(--ink);text-decoration:underline}
+.kp-alt b{color:var(--ink)}
+.kp-alt p+p{margin-top:6px}
+@media (max-width:619px){.kp.is-pc .kp-pc{grid-template-columns:1fr}}
+.kp-pc .kp-steps strong,.kp-alt a{white-space:nowrap}
+.kp .kp-gopc{border-radius:8px}
+@media (max-width:379px){.kp-pc .kp-steps strong{white-space:normal}.kp-pc,.kp-card{min-width:0}.kp.is-pc .kp-pc{grid-template-columns:minmax(0,1fr)}.kp-card{padding:16px 14px}}
 
 
 /* =========================================================

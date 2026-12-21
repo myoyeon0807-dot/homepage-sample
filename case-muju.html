@@ -16,7 +16,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Noto+Serif+KR:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="icon" type="image/png" href="images/favicon.png">
-<link rel="stylesheet" href="style.css?v=12211600">
+<link rel="stylesheet" href="style.css?v=12211639">
 </head>
 <body>
 
@@ -200,5 +200,62 @@
 })();
 </script>
 
+<dialog class="kp" id="kakaoPaste" aria-labelledby="kpT">
+  <button type="button" class="kp-x" aria-label="닫기">×</button>
+  <p class="kp-ok"></p>
+  <h2 id="kpT"></h2>
+  <div class="kp-m">
+    <ol class="kp-steps"><li><b>1</b><span class="kp-open"></span></li><li><b>2</b><span>채팅창 입력칸을 <strong>길게 눌러 [붙여넣기]</strong></span></li><li><b>3</b><span class="kp-send"></span></li></ol>
+  </div>
+  <div class="kp-pc">
+    <div class="kp-card"><b class="kp-h">PC 카카오톡으로</b>
+      <ol class="kp-steps"><li><b>1</b><span>아래 버튼을 누르고 <strong>카카오톡에서 쓰는 계정</strong>으로 로그인</span></li><li><b>2</b><span>PC 카카오톡에 뜨는 <strong>법률사무소 집현전 채팅창</strong> 열기</span></li><li><b>3</b><span class="kp-last"></span></li></ol>
+      <a class="btn btn-kakao kp-gopc" href="https://pf.kakao.com/_Pxksxhn/chat" target="_blank" rel="noopener">로그인하고 보내기</a></div>
+    <div class="kp-card kp-qr"><b class="kp-h">휴대폰으로</b>
+      <img src="images/kakao-qr.png" alt="법률사무소 집현전 카카오톡 채팅창으로 가는 QR 코드" width="350" height="350">
+      <p>휴대폰 카메라로 비추고 화면에 뜬 주소를 누르면 채팅창이 열립니다.</p></div>
+  </div>
+  <div class="kp-body"><p class="kp-lab">보내실 내용</p><pre class="kp-txt" tabindex="0"></pre></div>
+  <a class="btn btn-kakao kp-go" href="https://pf.kakao.com/_Pxksxhn/chat" target="_blank" rel="noopener">카카오톡 열기</a>
+  <div class="kp-alt">
+    <p class="kp-sw"><b>‘연결된 카카오톡이 없습니다’가 나오면</b> 다른 카카오계정으로 로그인된 상태입니다. <a href="https://accounts.kakao.com/logout?continue=https%3A%2F%2Fpf.kakao.com%2F_Pxksxhn%2Fchat" target="_blank" rel="noopener">로그아웃하고 계정 바꾸기</a></p>
+    <p>전화가 편하시면 <a href="tel:010-6497-4554"><b>010-6497-4554</b></a></p>
+  </div>
+</dialog>
+<script>
+/* 카카오톡 안내 창 (모든 쪽)
+   휴대폰: 답을 복사한 경우에만 붙여넣기 안내. 그냥 문의 버튼은 바로 카카오톡 앱으로.
+   PC: 카카오톡에서 쓰는 계정으로 로그인 → PC 카카오톡에 채팅창 → Ctrl+V. 크롬에 다른 계정이 들어 있으면 막히므로 계정 바꾸기 길을 둠.
+       PC 카카오톡 검색(12/21 변호사님 확인)과 kakaotalk:// 주소(12/21 시험)로는 채널 채팅창이 열리지 않음.
+       1:1 오픈채팅은 로그인 없이 열리지만 문의가 채널과 나뉘어 쓰지 않기로 함(12/21 변호사님 결정) */
+(function(){
+  var d=document.getElementById('kakaoPaste'), q=function(s){return d.querySelector(s)};
+  var isTouch=function(){return window.matchMedia('(pointer:coarse)').matches};
+  function show(txt,ok,video){
+    var t=isTouch();
+    d.className='kp '+(t?'is-m':'is-pc')+(txt?' has-txt':'');
+    q('.kp-ok').textContent=!txt?'':ok?'✓ 고르신 내용이 복사되었습니다':'자동 복사가 되지 않았습니다';
+    q('.kp-ok').classList.toggle('no',!ok);
+    q('#kpT').textContent=!txt?'카카오톡으로 문의하기':ok?'채팅창에 붙여넣기만 하세요':'아래 내용을 직접 복사해 주세요';
+    q('.kp-open').innerHTML=(ok?'':'아래 내용을 <strong>복사</strong>한 뒤 ')+'<strong>카카오톡을 엽니다</strong>';
+    q('.kp-send').innerHTML=video?'<strong>영상도 함께</strong> 보내 주세요':'<strong>보내기</strong>를 누르면 끝입니다';
+    q('.kp-last').innerHTML=!txt?'사고 상황을 적어 <strong>보내기</strong>':(ok?'':'아래 내용을 복사해 ')+'<strong>Ctrl + V</strong>로 붙여 넣고 '+(video?'<strong>영상도 함께</strong> 보내기':'<strong>보내기</strong>');
+    q('.kp-txt').textContent=txt||'';
+    if(d.showModal){if(!d.open)d.showModal()}else d.setAttribute('open','');
+    q(t?'.kp-go':'.kp-gopc').focus({preventScroll:true}); d.scrollTop=0;
+  }
+  window.JHJ_paste=function(txt,video){
+    var old=function(){var a=document.createElement('textarea'),g=false;a.value=txt;document.body.appendChild(a);a.select();try{g=document.execCommand('copy')}catch(e){}a.remove();show(txt,g,video)};
+    if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function(){show(txt,true,video)},old); else old();
+  };
+  var c=function(){d.close?d.close():d.removeAttribute('open')};
+  q('.kp-x').onclick=c; d.onclick=function(e){if(e.target===d)c()};
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href="https://pf.kakao.com/_Pxksxhn/chat"]');
+    if(!a||d.contains(a)||isTouch()||e.ctrlKey||e.metaKey||e.shiftKey) return;
+    e.preventDefault(); show('',true,false);
+  });
+})();
+</script>
 </body>
 </html>

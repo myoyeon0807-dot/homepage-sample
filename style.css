@@ -1558,6 +1558,7 @@ main h1,main h2,main h3,main h4,main summary,main .lead,main .sec-lead,main .pag
 .qz-soft .qz-copied{margin:0}
 @media (min-width:700px){.qz-soft .qz-copied{grid-column:1/-1}}
 .qz-urgent b,.qz-urgent p,.qz-soft small{text-wrap:balance}
+.lp-points b{text-wrap:balance}
 
 
 /* =========================================================

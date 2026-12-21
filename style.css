@@ -1550,6 +1550,15 @@ main h1,main h2,main h3,main h4,main summary,main .lead,main .sec-lead,main .pag
   .profile-photo img{aspect-ratio:auto;height:480px;object-fit:contain;object-position:50% 100%}
 }
 
+/* 12/21 자가진단: 전화 상자가 없는 단계의 카카오톡 문의 상자 (급한 전화 상자보다 차분하게) */
+.qz-urgent.qz-soft{background:var(--brass-soft,#f3ecdd);border:1px solid var(--gold-l);color:var(--ink)}
+.qz-soft b{color:var(--ink)}
+.qz-soft p{color:var(--text)}
+.qz-soft small{display:block;margin-top:4px;font-size:13.5px;color:var(--muted)}
+.qz-soft .qz-copied{margin:0}
+@media (min-width:700px){.qz-soft .qz-copied{grid-column:1/-1}}
+.qz-urgent b,.qz-urgent p,.qz-soft small{text-wrap:balance}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)

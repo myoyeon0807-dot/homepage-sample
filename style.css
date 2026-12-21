@@ -1587,6 +1587,14 @@ main h1,main h2,main h3,main h4,main summary,main .lead,main .sec-lead,main .pag
 .bb-band svg{flex:none;width:24px;height:24px;color:var(--acc-l)}
 .bb-form legend small{display:block;margin-top:2px}
 
+/* 12/21 변호사님: 휴대폰 약력은 띠 대신 네모 상자. 팔과 손을 가리지 않게 사진 아래 끝에 걸침 */
+@media (max-width:899px){
+  .hero-photo{background:none}
+  .hero-photo img{background:#d4cbbc}
+  .hero-sign{position:relative;left:auto;bottom:auto;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:0;width:max-content;margin:-26px 0 0 22px;padding:14px 20px 13px;background:var(--ink);box-shadow:0 10px 24px rgba(var(--ink-rgb),.22)}
+  .hero-sign .ko{margin-top:4px}
+}
+
 
 /* =========================================================
    분위기(색) 후보 4가지 — 예시 홈페이지에서 눌러서 비교 (2026-12-14)
